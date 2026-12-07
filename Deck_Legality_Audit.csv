@@ -1,0 +1,59 @@
+﻿Monster,ID,Deck size,Maximum copies,Gems exceeding four copies,Regional deck match,Deck ROM offset
+Marion,00,20,4,,True,0x2830a
+Ace,01,20,4,,True,0x2831e
+Kelly,02,20,4,,True,0x28332
+Libby,03,20,4,,True,0x28346
+Buster,04,20,4,,True,0x2835a
+Bas,05,20,4,,True,0x2836e
+Giran,06,20,4,,True,0x28382
+Guran,07,20,4,,True,0x28396
+Patran,08,20,2,,True,0x283aa
+Loover,09,20,4,,True,0x283be
+Harry,0A,20,4,,True,0x283d2
+Zubada,0B,20,4,,True,0x283e6
+Tongo,0C,20,4,,True,0x283fa
+Icarus,0D,20,4,,True,0x2840e
+Argon,0E,20,6,Spinout ×6,True,0x28422
+Isarko,0F,20,4,,True,0x28436
+Isarmi,10,20,4,,True,0x2844a
+Isarie,11,20,4,,True,0x2845e
+Pocky,12,20,4,,True,0x28472
+Ulan,13,20,4,,True,0x28486
+Rob,14,20,4,,True,0x2849a
+Hot,15,20,4,,True,0x284ae
+Pot,16,20,4,,True,0x284c2
+Hat,17,20,4,,True,0x284d6
+Mule,18,20,4,,True,0x284ea
+Macron,19,20,3,,True,0x284fe
+Art,1A,20,3,,True,0x28512
+Mocco,1B,20,4,,True,0x28526
+Nube,1C,20,4,,True,0x2853a
+Kabcho,1D,20,4,,True,0x2854e
+Kalgon,1E,20,4,,True,0x28562
+Taurus,1F,20,4,,True,0x28576
+Helion,20,20,4,,True,0x2858a
+Makmki,21,20,4,,True,0x2859e
+Pipino,22,20,4,,True,0x285b2
+Popoki,23,20,4,,True,0x285c6
+Prop,24,20,4,,True,0x285da
+Popper,25,20,4,,True,0x285ee
+Tak,26,20,3,,True,0x28602
+Gyro,27,20,6,Punch ×5; GemWave ×6,True,0x28616
+Pakkum,28,20,4,,True,0x2862a
+Niko,29,20,3,,True,0x2863e
+Elias,2A,20,4,,True,0x28652
+Image,2B,20,3,,True,0x28666
+Wave,2C,20,4,,True,0x2867a
+Ribbon,2D,20,4,,True,0x2868e
+Piyo,2E,20,4,,True,0x286a2
+Ferio,2F,20,4,,True,0x286b6
+Hebo,30,20,4,,True,0x286ca
+Gizmo,31,20,5,Drgnscl ×5,True,0x286de
+Kromar,32,20,5,MtrDrve ×5,True,0x286f2
+Cupee,33,20,4,,True,0x28706
+Kabara,34,20,4,,True,0x2871a
+Akua,35,20,4,,True,0x2872e
+Gajul,36,20,4,,True,0x28742
+Tricky,37,20,3,,True,0x28756
+Spider,38,20,4,,True,0x2876a
+Copini,39,20,4,,True,0x2877e

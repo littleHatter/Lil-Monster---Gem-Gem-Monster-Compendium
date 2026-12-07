@@ -1,0 +1,1 @@
+Native resolution. Idle matches approved reference. Candidate actions transferred from Marion; not independently verified. Frame IDs normalized to Marion layout; second bank slot omits F01. Rejected out-of-block reads: [].

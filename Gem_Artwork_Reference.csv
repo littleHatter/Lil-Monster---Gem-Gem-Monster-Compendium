@@ -1,0 +1,61 @@
+﻿Gem ID (hex),Artwork number,English name,ROM offset,Palette,Mapping evidence
+00,1,Rocker,06A4E0,Circle,Sequential mapping inferred
+01,2,Poop,06A520,Circle,Player identified
+02,3,XLaser,06A560,Circle,Sequential mapping inferred
+03,4,Powder,06A5A0,Circle,Sequential mapping inferred
+04,5,Kick,06A5E0,Circle,Sequential mapping inferred
+05,6,Vampire,06A620,Circle,Sequential mapping inferred
+06,7,Copy,06A660,Circle,Sequential mapping inferred
+07,8,Combat,06A6A0,Circle,Sequential mapping inferred
+08,9,Combo,06A6E0,Circle,Sequential mapping inferred
+09,10,GemWave,06A720,Circle,Sequential mapping inferred
+0A,11,Virus,06A760,Circle,Sequential mapping inferred
+0B,12,Hi Kick,06A7A0,Circle,Sequential mapping inferred
+0C,13,Stun,06A7E0,Circle,Player identified
+0D,14,HedButt,06A820,Circle,Sequential mapping inferred
+0E,15,Sword,06A860,Circle,Player identified
+0F,16,Bio,06A8A0,Circle,Sequential mapping inferred
+10,17,Charm,06A8E0,Circle,Player identified
+11,18,UHF,06A920,Circle,Sequential mapping inferred
+12,19,Nail,06A960,Circle,Sequential mapping inferred
+13,20,Spinout,06A9A0,Circle,Sequential mapping inferred
+14,21,Poison,06A9E0,Circle,Sequential mapping inferred
+15,22,Remedy,06AA20,Circle,Sequential mapping inferred
+16,23,Drgnscl,06AA60,Circle,Sequential mapping inferred
+17,24,Needle,06AAA0,Circle,Sequential mapping inferred
+18,25,Punch,06AAE0,Circle,Sequential mapping inferred
+19,26,Powerfl,06AB20,Circle,Sequential mapping inferred
+1A,27,Hammer,06AB60,Circle,Sequential mapping inferred
+1B,28,Heal,06ABA0,Circle,Player identified
+1C,29,Healx2,06ABE0,Circle,Player identified
+1D,30,Healx4,06AC20,Circle,Player identified
+1E,31,Catcher,06AC60,Circle,Sequential mapping inferred
+1F,32,Dowser,06ACA0,Circle,Sequential mapping inferred
+20,33,Plasma,06ACE0,Circle,Sequential mapping inferred
+21,34,Flash,06AD20,Circle,Player identified
+22,35,Clutz,06AD60,Circle,Sequential mapping inferred
+23,36,MtrDrve,06ADA0,Circle,Sequential mapping inferred
+24,37,♠Killer,06ADE0,Circle,Player identified
+25,38,♥Killer,06AE20,Circle,Player identified
+26,39,♣Killer,06AE60,Circle,Player identified
+27,40,♦Killer,06AEA0,Circle,Player identified
+28,41,Shield,06AEE0,Square,Sequential mapping inferred
+29,42,Death,06AF20,Square,Sequential mapping inferred
+2A,43,Hbrnate,06AF60,Square,Sequential mapping inferred
+2B,44,Dream,06AFA0,Square,Sequential mapping inferred
+2C,45,Counter,06AFE0,Square,Sequential mapping inferred
+2D,46,Reflect,06B020,Square,Sequential mapping inferred
+2E,47,MinHand,06B060,Square,Sequential mapping inferred
+2F,48,Helmet,06B0A0,Square,Sequential mapping inferred
+30,49,Life,06B0E0,Square,Sequential mapping inferred
+31,50,Vaccine,06B120,Square,Player identified
+32,51,HiSpeed,06B160,Square,Sequential mapping inferred
+33,52,♠Change,06B1A0,Square,Player identified
+34,53,♥Change,06B1E0,Square,Player identified
+35,54,♣Change,06B220,Square,Player identified
+36,55,♦Change,06B260,Square,Player identified
+37,56,★Change,06B2A0,Square,Player identified
+38,57,♠Block,06B2E0,Square,Sequential mapping inferred
+39,58,♥Block,06B320,Square,Sequential mapping inferred
+3A,59,♣Block,06B360,Square,Sequential mapping inferred
+3B,60,♦Block,06B3A0,Square,Sequential mapping inferred

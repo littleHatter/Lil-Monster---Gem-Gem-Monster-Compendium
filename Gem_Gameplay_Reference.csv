@@ -1,0 +1,61 @@
+﻿Gem ID,Name,Target,Initial Damage,Added effect,Other sources
+00,Rocker,Opponent,40 + Monster’s Attack Bonus,Damage is halved if the target is holding a Helmet gem.,None documented
+01,Poop,Opponent,0,Resets the opponent’s action gauge to zero. Helmet plays its defensive animation but does not prevent the reset.,None documented
+02,XLaser,Opponent,50 + Monster’s Attack Bonus,Bypasses the Reflect gem’s damage-reflecting effect.,None documented
+03,Powder,Opponent,0,Confusion (CF); random gem selection. Status clears after the affected monster takes four turn-ending actions; Vaccine prevents application.,Shuffle (2 points minimum)
+04,Kick,Opponent,16 + Monster’s Attack Bonus,None,Shuffle (1 point)
+05,Vampire,Opponent; user (HP recovery),30,Heals attacker by calculated damage,None documented
+06,Copy,Depends on the executed gem(s),0,Repeats the last non-Copy gem used by the user (Clutz if none). Copying Dowser deals 0 damage and does not start a cascade.,None documented
+07,Combat,Opponent’s hand,0,Temporarily converts the first occupied opposing slot not already containing Death into Death. Original gem returns to the deck when removed from the hand.,None documented
+08,Combo,Opponent,20 × (1 + number of Combo gems held); four copies yield 100,"Deals 20 damage plus 20 for each held Combo copy, then consumes the other held Combo gems.",Mini Car GP prize. · Shuffle (8 points minimum)
+09,GemWave,Opponent’s hand,0,Discards the opponent’s entire hand and can interrupt a pending action.,None documented
+0A,Virus,Holder’s hand; user when played,0,"While held, spreads to the first occupied non-Virus slot after three turn commitments. Playing Virus costs the user 25 HP. Transformed gems regain their original identity when removed from the hand.",Mini Car GP
+0B,Hi Kick,Opponent,20 + Monster’s Attack Bonus,None,None documented (see Paper Crane gift above/below)
+0C,Stun,Opponent,20 + Monster’s Attack Bonus,Ordinary damage plus Paralysis (PL); Vaccine prevents application. Cannot reapply while the target is already paralysed. Status clears after the inflicting monster takes two turn-ending actions (including the turn the status was inflicted).,GEMROKU prize
+0D,HedButt,Opponent,30 + Monster’s Attack Bonus,None,CLeague completion reward (repeatable)
+0E,Sword,Opponent,50 + Monster’s Attack Bonus,Damage is halved if the target is holding a Shield gem.,None documented
+0F,Bio,Opponent’s hand,0,Temporarily converts the first occupied opposing slot not already containing Virus into Virus. Original gem returns to the deck when removed from the hand.,ALeague completion reward (repeatable)
+10,Charm,Opponent,10 + Monster’s Attack Bonus,Ordinary damage plus Paralysis (PL); Vaccine prevents application. Cannot reapply while the target is already paralysed. Status clears after the inflicting monster takes two turn-ending actions (including the turn the status was inflicted).,None documented
+11,UHF,Opponent,30 + Monster’s Attack Bonus,Bypasses the Reflect gem’s damage-reflecting effect.,None documented
+12,Nail,Opponent,10 + Monster’s Attack Bonus,None,None documented
+13,Spinout,Opponent,26 + Monster’s Attack Bonus,None,GEMROKU prize
+14,Poison,Opponent,10 + Monster’s Attack Bonus,"Inflicts Poison (PS), unless Vaccine is held. Poison costs the affected monster 10 HP after each completed action until cured.",None documented
+15,Remedy,User,0,Cures Poison (PS).,Mini Car GP
+16,Drgnscl,Opponent,Maximum HP − Current HP,None,None documented
+17,Needle,Opponent,10 + Monster’s Attack Bonus,None,None documented
+18,Punch,Opponent,10 + Monster’s Attack Bonus,None,None documented
+19,Powerfl,User,0,Restores 200 HP and clears status.,None documented
+1A,Hammer,Opponent; opponent’s hand,30 + Monster’s Attack Bonus,Ordinary damage; discards opposing Shield and Reflect gems.,Shuffle (4–5 points)
+1B,Heal,User,0,Restores 50 HP,None documented
+1C,Healx2,User,0,Restores 100 HP,Shuffle (3 points minimum)
+1D,Healx4,User,0,Restores 200 HP,None documented
+1E,Catcher,Opponent,10 + Monster’s Attack Bonus,None,None documented
+1F,Dowser,Depends on the executed gem(s),0,"Executes occupied hand slots from top to bottom, including Dowser itself. Additional Dowser gems and copies of Dowser do not start another cascade. Copy repeats the last non-Copy gem executed. Life and Vaccine apply once before the cascade; Death and Poison once after.",None documented
+20,Plasma,Opponent,50 + Monster’s Attack Bonus,Bypasses the Reflect gem’s damage-reflecting effect.,None documented
+21,Flash,Opponent,15 + Monster’s Attack Bonus,Ordinary damage plus Paralysis (PL); Vaccine prevents application. Cannot reapply while the target is already paralysed. Status clears after the inflicting monster takes two turn-ending actions (including the turn the status was inflicted).,None documented
+22,Clutz,Opponent,1,None,Starting gem; repeatable Hebo battle.
+23,MtrDrve,Opponent,100 + Monster’s Attack Bonus,Damage is halved if the target is holding a Helmet gem.,None documented
+24,♠Killer,Opponent,100 against matching type; otherwise 20,None,BLeague completion reward (repeatable)
+25,♥Killer,Opponent,100 against matching type; otherwise 20,None,None documented
+26,♣Killer,Opponent,100 against matching type; otherwise 20,None,None documented
+27,♦Killer,Opponent,100 against matching type; otherwise 20,None,Shuffle (10 points minimum)
+28,Shield,Holder,0,Halves Sword damage per held copy,None documented
+29,Death,Holder,0,"10 HP damage after holder completes an action, once if any Death remains in hand; duplicates do not stack. Discarding last copy before check can avoid damage.",Mini Car GP prize.
+2A,Hbrnate,Holder,0,"While held, replaces standard damage effects of other used gems with a 50 HP recovery. Secondary effects of gems remain active. Playing the last Hbrnate ends the override.",Shuffle (13 points minimum)
+2B,Dream,Opponent (while held),0,"Each held Dream inflicts 10 HP on the opponent after each opposing action, including healing. Applied after hand-altering effects. Disabled by holder’s Paralysis, but not Hbrnate. Stacks.",None documented
+2C,Counter,Opponent (while held),0,"Each held Counter returns one fifth of incoming damage, rounded down per copy. Disabled by holder’s Paralysis, but not Hbrnate. Stacks.",None documented
+2D,Reflect,Opponent (while held),0,"Each held Reflect returns incoming damage except from XLaser, UHF and Plasma. Disabled by holder’s Paralysis, but not Hbrnate. Stacks.",SLeague completion reward (repeatable)
+2E,MinHand,Holder,0,Doubles outgoing damage while it remains in the hand. Does not stack.,None documented
+2F,Helmet,Holder,0,Halves Rocker and MtrDrve damage. Poop triggers the defensive animation despite dealing no damage; the Helmet user’s action gauge is still reset to zero.,None documented
+30,Life,Holder,0,"Restores 10 HP per held copy immediately before gem execution, capped at maximum HP. Stacks.",None documented
+31,Vaccine,Holder,0,"Prevents Paralysis, Poison and Confusion; clears existing status before execution. Does not prevent Bio or Combat.",GEMROKU prize
+32,HiSpeed,Holder,0,"While held, doubles the rate the turn gauge fills and halves the Love-dependent action delay. Multiple copies do not stack.",Shuffle (6–7 points)
+33,♠Change,Holder,0,"Held type override, recalculated for acting side. Highest priority wins: ★ > ♠ > ♥ > ♣ > ♦. Playing the gem removes it from hand.",None documented
+34,♥Change,Holder,0,"Held type override, recalculated for acting side. Highest priority wins: ★ > ♠ > ♥ > ♣ > ♦. Playing the gem removes it from hand.",None documented
+35,♣Change,Holder,0,"Held type override, recalculated for acting side. Highest priority wins: ★ > ♠ > ♥ > ♣ > ♦. Playing the gem removes it from hand.",None documented
+36,♦Change,Holder,0,"Held type override, recalculated for acting side. Highest priority wins: ★ > ♠ > ♥ > ♣ > ♦. Playing the gem removes it from hand.",None documented
+37,★Change,Holder,0,"Held type override, recalculated for acting side. Highest priority wins: ★ > ♠ > ♥ > ♣ > ♦. Playing the gem removes it from hand.",Created from five GemChips; flies to Spiral Wood after Kromar battle. Obtained by defeating Gizmo. Trading also possible.
+38,♠Block,Holder,0,Halves incoming damage from matching attacker suit per held copy,None documented
+39,♥Block,Holder,0,Halves incoming damage from matching attacker suit per held copy,None documented
+3A,♣Block,Holder,0,Halves incoming damage from matching attacker suit per held copy,None documented
+3B,♦Block,Holder,0,Halves incoming damage from matching attacker suit per held copy,None documented

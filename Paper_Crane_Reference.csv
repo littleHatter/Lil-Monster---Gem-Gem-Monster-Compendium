@@ -1,0 +1,59 @@
+﻿Bestiary number,Monster,Gem ID,Reward,Conditional probability assuming uniform RNG,ROM offset,Japanese ROM offset,Availability note
+1,Marion,09,GemWave,50%,00B5B7,00B670,Ordinary gifting branch; requires summoned opponent
+2,Ace,09,GemWave,50%,00B5B8,00B671,Ordinary gifting branch; requires summoned opponent
+3,Kelly,09,GemWave,50%,00B5B9,00B672,Programmed reward inaccessible: Arena-exclusive opponent
+4,Libby,09,GemWave,50%,00B5BA,00B673,Ordinary gifting branch; requires summoned opponent
+5,Buster,09,GemWave,50%,00B5BB,00B674,Ordinary gifting branch; requires summoned opponent
+6,Bas,09,GemWave,50%,00B5BC,00B675,Ordinary gifting branch; requires summoned opponent
+7,Giran,0B,Hi Kick,50%,00B5BD,00B676,Ordinary gifting branch; requires summoned opponent
+8,Guran,0B,Hi Kick,50%,00B5BE,00B677,Ordinary gifting branch; requires summoned opponent
+9,Patran,0B,Hi Kick,50%,00B5BF,00B678,Ordinary gifting branch; requires summoned opponent
+10,Loover,0B,Hi Kick,50%,00B5C0,00B679,Ordinary gifting branch; requires summoned opponent
+11,Harry,0B,Hi Kick,50%,00B5C1,00B67A,Ordinary gifting branch; requires summoned opponent
+12,Zubada,0B,Hi Kick,50%,00B5C2,00B67B,Ordinary gifting branch; requires summoned opponent
+13,Tongo,0B,Hi Kick,50%,00B5C3,00B67C,Ordinary gifting branch; requires summoned opponent
+14,Icarus,03,Powder,50%,00B5C4,00B67D,Ordinary gifting branch; requires summoned opponent
+15,Argon,03,Powder,50%,00B5C5,00B67E,Programmed reward inaccessible: Cool Joe boss — Mt. Coral screen 2
+16,Isarko,03,Powder,50%,00B5C6,00B67F,Ordinary gifting branch; requires summoned opponent
+17,Isarmi,03,Powder,50%,00B5C7,00B680,Ordinary gifting branch; requires summoned opponent
+18,Isarie,03,Powder,50%,00B5C8,00B681,Ordinary gifting branch; requires summoned opponent
+19,Pocky,10,Charm,50%,00B5C9,00B682,Ordinary gifting branch; requires summoned opponent
+20,Ulan,10,Charm,50%,00B5CA,00B683,Ordinary gifting branch; requires summoned opponent
+21,Rob,10,Charm,50%,00B5CB,00B684,Ordinary gifting branch; requires summoned opponent
+22,Hot,10,Charm,50%,00B5CC,00B685,Ordinary gifting branch; requires summoned opponent
+23,Pot,10,Charm,50%,00B5CD,00B686,Ordinary gifting branch; requires summoned opponent
+24,Hat,10,Charm,50%,00B5CE,00B687,Ordinary gifting branch; requires summoned opponent
+25,Mule,15,Remedy,50%,00B5CF,00B688,Ordinary gifting branch; requires summoned opponent
+26,Macron,15,Remedy,50%,00B5D0,00B689,Ordinary gifting branch; requires summoned opponent
+27,Art,15,Remedy,50%,00B5D1,00B68A,Programmed reward inaccessible: No known single-player battle using fixed profile
+28,Mocco,15,Remedy,50%,00B5D2,00B68B,Ordinary gifting branch; requires summoned opponent
+29,Nube,15,Remedy,50%,00B5D3,00B68C,Ordinary gifting branch; requires summoned opponent
+30,Kabcho,15,Remedy,50%,00B5D4,00B68D,Ordinary gifting branch; requires summoned opponent
+31,Kalgon,28,Shield,50%,00B5D5,00B68E,Ordinary gifting branch; requires summoned opponent
+32,Taurus,28,Shield,50%,00B5D6,00B68F,Ordinary gifting branch; requires summoned opponent
+33,Helion,30,Life,50%,00B5D7,00B690,Ordinary gifting branch; requires summoned opponent
+34,Makmki,31,Vaccine,50%,00B5D8,00B691,Ordinary gifting branch; requires summoned opponent
+35,Pipino,30,Life,50%,00B5D9,00B692,Ordinary gifting branch; requires summoned opponent
+36,Popoki,10,Charm,50%,00B5DA,00B693,Ordinary gifting branch; requires summoned opponent
+37,Prop,10,Charm,50%,00B5DB,00B694,Ordinary gifting branch; requires summoned opponent
+38,Popper,15,Remedy,50%,00B5DC,00B695,Ordinary gifting branch; requires summoned opponent
+39,Tak,31,Vaccine,50%,00B5DD,00B696,Ordinary gifting branch; requires summoned opponent
+40,Gyro,FF,None,0%,00B5DE,00B697,No programmed reward
+41,Pakkum,FF,None,0%,00B5DF,00B698,No programmed reward
+42,Niko,15,Remedy,50%,00B5E0,00B699,Ordinary gifting branch; requires summoned opponent
+43,Elias,28,Shield,50%,00B5E1,00B69A,Ordinary gifting branch; requires summoned opponent
+44,Image,31,Vaccine,50%,00B5E2,00B69B,Ordinary gifting branch; requires summoned opponent
+45,Wave,28,Shield,50%,00B5E3,00B69C,Ordinary gifting branch; requires summoned opponent
+46,Ribbon,28,Shield,50%,00B5E4,00B69D,Ordinary gifting branch; requires summoned opponent
+47,Piyo,30,Life,50%,00B5E5,00B69E,Ordinary gifting branch; requires summoned opponent
+48,Ferio,30,Life,50%,00B5E6,00B69F,Ordinary gifting branch; requires summoned opponent
+49,Hebo,03,Powder,50%,00B5E7,00B6A0,Ordinary gifting branch; requires summoned opponent
+50,Gizmo,FF,None,0%,00B5E8,00B6A1,No programmed reward
+51,Kromar,FF,None,0%,00B5E9,00B6A2,No programmed reward
+52,Cupee,09,GemWave,50%,00B5EA,00B6A3,Ordinary gifting branch; requires summoned opponent
+53,Kabara,09,GemWave,50%,00B5EB,00B6A4,Ordinary gifting branch; requires summoned opponent
+54,Akua,31,Vaccine,50%,00B5EC,00B6A5,Ordinary gifting branch; requires summoned opponent
+55,Gajul,31,Vaccine,50%,00B5ED,00B6A6,Ordinary gifting branch; requires summoned opponent
+56,Tricky,0B,Hi Kick,50%,00B5EE,00B6A7,Ordinary gifting branch; requires summoned opponent
+57,Spider,0B,Hi Kick,50%,00B5EF,00B6A8,Ordinary gifting branch; requires summoned opponent
+58,Copini,37,★Change,50%,00B5F0,00B6A9,Programmed reward inaccessible: Arena-exclusive opponent

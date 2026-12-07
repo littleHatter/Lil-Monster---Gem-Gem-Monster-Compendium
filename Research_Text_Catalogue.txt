@@ -1,0 +1,328 @@
+Lil' Monster — ROM text extraction, corrected biography edition
+Source SHA-1: cb812599f23f8812ff756e269a621de39b1b1def
+All 58 English biographies mapped by the Picture Book's actual continuation lookup at ROM 0x55E7B (bank 15, CPU $5E7B). 43 two-page entries; 15 single-page entries. Opening table at 0x483E8; continuation message pointers at 0x4411C + 2*message ID (bank 11). Original spelling preserved. Line breaks joined for reading; hyphens retained. Static code/data verification, not emulator execution.
+Numbers below are zero-based internal indices; public bestiary uses one-based numbering.
+
+BESTIARY
+00 Marion
+A very popular monster. He is friendly and prankish.
+ROM: name 4475C; bio 4AF6F; continuation 45E82 (message 01F3)
+
+01 Ace
+Seems snobbish but in fact is nice.
+ROM: name 44763; bio 4AF8D; no continuation
+
+02 Kelly
+Cranky little guy, but he is always nice to Libby.
+ROM: name 4476A; bio 4AFB1; continuation 45E99 (message 01F4)
+
+03 Libby
+Pampered and dis-likes fighting.
+ROM: name 44771; bio 4AFD5; no continuation
+
+04 Buster
+Talkative and impatient.
+ROM: name 44778; bio 4AFF7; no continuation
+
+05 Bas
+Honest, and popular with the other monsters.
+ROM: name 4477F; bio 4B010; continuation 45EA8 (message 01F5)
+
+06 Giran
+Likes fighting and is never content.
+ROM: name 44786; bio 4B02D; no continuation
+
+07 Guran
+Says he's Patran's pupil, but Patran denies this.
+ROM: name 4478D; bio 4B052; continuation 45EB8 (message 01F6)
+
+08 Patran
+A proud, but soft-hearted monster.
+ROM: name 44794; bio 4B077; continuation 45EC5 (message 01F7)
+
+09 Loover
+Patient and calm. He is a gourmet and eats slowly.
+ROM: name 4479B; bio 4B091; continuation 45ECE (message 01F8)
+
+10 Harry
+Usually calm but once angered, beware!
+ROM: name 447A2; bio 4B0B3; continuation 45EDF (message 01F9)
+
+11 Zubada
+Looks like he enjoys fighting but in actuality is very mellow.
+ROM: name 447A9; bio 4B0D2; continuation 45EE7 (message 01FA)
+
+12 Tongo
+Lazy most of the time, but able to focus when it matters.
+ROM: name 447B0; bio 4B0F0; continuation 45F08 (message 01FB)
+
+13 Icarus
+A rare monster from far away. His personality is a mystery.
+ROM: name 447B7; bio 4B110; continuation 45F22 (message 01FC)
+
+14 Argon
+Ferocious and a follower of Cool Joe.
+ROM: name 447BE; bio 4B12E; continuation 45F40 (message 01FD)
+
+15 Isarko
+Yearns to be human, and dislikes being called a monster.
+ROM: name 447C5; bio 4B14A; continuation 45F4A (message 01FE)
+
+16 Isarmi
+Says he's an ally of justice but he doesn't fight fairly.
+ROM: name 447CC; bio 4B162; continuation 45F6B (message 01FF)
+
+17 Isarie
+This is not a stuffed animal. Don't let its looks fool you.
+ROM: name 447D3; bio 4B183; continuation 45F84 (message 0200)
+
+18 Pocky
+Takes to people right away. Smart, so keep an eye on him.
+ROM: name 447DA; bio 4B1A1; continuation 45FA2 (message 0201)
+
+19 Ulan
+Intelligent and understands some human speech.
+ROM: name 447E1; bio 4B1BD; continuation 45FC0 (message 0202)
+
+20 Rob
+Cute monster that loves gem battles.
+ROM: name 447E8; bio 4B1DE; continuation 45FCE (message 0203)
+
+21 Hot
+Usually lives in snowy mountains. Loves to sleep.
+ROM: name 447EF; bio 4B1F6; continuation 45FDB (message 0204)
+
+22 Pot
+Lives in a cave so he doesn't have many monster friends.
+ROM: name 447F6; bio 4B218; continuation 45FEB (message 0205)
+
+23 Hat
+Won't go out without his cap. Rumor has it that he is bald.
+ROM: name 447FD; bio 4B236; continuation 46006 (message 0206)
+
+24 Mule
+Only those who are pure can see him.
+ROM: name 44804; bio 4B254; no continuation
+
+25 Macron (alternate table: Macaro)
+An aloof monster who doesn't think deeply about things.
+ROM: name 4480B; bio 4B279; continuation 46024 (message 0207)
+
+26 Art
+Resistant to cold and hates Cool Joe.
+ROM: name 44812; bio 4B296; continuation 4603F (message 0208)
+
+27 Mocco
+Inexperienced, but makes up for this fact by trying hard.
+ROM: name 44819; bio 4B2B2; continuation 46049 (message 0209)
+
+28 Nube
+Doesn't use gems effectively. Will someone please help him out?
+ROM: name 44820; bio 4B2D2; continuation 46063 (message 020A)
+
+29 Kabcho (alternate table: Kabach)
+Will eat anything including gems.
+ROM: name 44827; bio 4B2F5; no continuation
+
+30 Kalgon
+An old monster who wants to retire from gem battles.
+ROM: name 4482E; bio 4B317; continuation 46080 (message 020B)
+
+31 Taurus
+Violent monster, don't anger him.
+ROM: name 44835; bio 4B333; no continuation
+
+32 Helion
+Aims to be the best gem battler.
+ROM: name 4483C; bio 4B355; no continuation
+
+33 Makmki
+Raised near water. Gets angry when anyone calls him "poop".
+ROM: name 44843; bio 4B376; continuation 46099 (message 020C)
+
+34 Pipino
+Only comes out when the weather is nice and warm.
+ROM: name 4484A; bio 4B399; continuation 460B2 (message 020D)
+
+35 Popoki
+Excellent sense of battle! What makes him so strong?
+ROM: name 44851; bio 4B3B9; continuation 460C4 (message 020E)
+
+36 Prop
+Good at fast, flying fights.
+ROM: name 44858; bio 4B3D9; no continuation
+
+37 Popper
+Breeds quickly. United closely to its own kind.
+ROM: name 4485F; bio 4B3F6; continuation 460D9 (message 020F)
+
+38 Tak
+Superb defensive abilities.
+ROM: name 44866; bio 4B415; no continuation
+
+39 Gyro
+Cool Joe's pet monster. Ignores all gem battle rules.
+ROM: name 4486D; bio 4B431; continuation 460EA (message 0210)
+
+40 Pakkum
+None of the other monsters want to be seen with him.
+ROM: name 44874; bio 4B451; continuation 46100 (message 0211)
+
+41 Niko
+Acts like an old man and he smells kind of funny.
+ROM: name 4487B; bio 4B474; continuation 46112 (message 0212)
+
+42 Elias
+An alien monster originally from another planet.
+ROM: name 44882; bio 4B497; continuation 46121 (message 0213)
+
+43 Image
+Clumsy, and isn't comfortable around others.
+ROM: name 44889; bio 4B4B8; continuation 46131 (message 0214)
+
+44 Wave
+Believes he is the best looking monster.
+ROM: name 44890; bio 4B4D6; continuation 46140 (message 0215)
+
+45 Ribbon
+Doesn't enjoy fighting, but will if he is pushed.
+ROM: name 44897; bio 4B4F6; continuation 46149 (message 0216)
+
+46 Piyo
+A great monster who enjoys participating in gem battles.
+ROM: name 4489E; bio 4B512; continuation 4615F (message 0217)
+
+47 Ferio
+A legendary hero. All monsters want to get along with him.
+ROM: name 448A5; bio 4B52D; continuation 4617D (message 0218)
+
+48 Hebo
+Doesn't use his brain much.
+ROM: name 448AC; bio 4B54C; no continuation
+
+49 Gizmo
+More violent than other monsters. A terrifying devil.
+ROM: name 448B3; bio 4B568; continuation 46199 (message 0219)
+
+50 Kromar
+Cruel, showy, narcissistic and strong!
+ROM: name 448BA; bio 4B58A; continuation 461AD (message 021A)
+
+51 Cupee
+A coward who someday wants to be strong.
+ROM: name 448C1; bio 4B5A5; continuation 461B9 (message 021B)
+
+52 Kabara
+When threatened, he will roll up in a ball to protect himself.
+ROM: name 448C8; bio 4B5C0; continuation 461C7 (message 021C)
+
+53 Akua
+Best swimmer among all the monsters.
+ROM: name 448CF; bio 4B5E1; no continuation
+
+54 Gajul
+Violent tempered. Loves fighting.
+ROM: name 448D6; bio 4B606; no continuation
+
+55 Tricky
+Quick learner and always positive.
+ROM: name 448DD; bio 4B628; no continuation
+
+56 Spider
+Conceited and not very friendly.
+ROM: name 448E4; bio 4B64B; no continuation
+
+57 Copini
+Seems cute, but in reality is tough and silet.
+ROM: name 448EB; bio 4B66C; continuation 461E5 (message 021D)
+
+GEM NAMES — 60 entries, associations not yet verified
+[2B]–[2E] and [1C] are unresolved glyphs.
+00 Rocker (4457C)
+01 Poop (44584)
+02 XLaser (4458C)
+03 Powder (44594)
+04 Kick (4459C)
+05 Vampire (445A4)
+06 Copy (445AC)
+07 Combat (445B4)
+08 Combo (445BC)
+09 GemWave (445C4)
+10 Virus (445CC)
+11 Hi Kick (445D4)
+12 Stun (445DC)
+13 HedButt (445E4)
+14 Sword (445EC)
+15 Bio (445F4)
+16 Charm (445FC)
+17 UHF (44604)
+18 Nail (4460C)
+19 Spinout (44614)
+20 Poison (4461C)
+21 Remedy (44624)
+22 Drgnscl (4462C)
+23 Needle (44634)
+24 Punch (4463C)
+25 Powerfl (44644)
+26 Hammer (4464C)
+27 Heal (44654)
+28 Healx2 (4465C)
+29 Healx4 (44664)
+30 Catcher (4466C)
+31 Dowser (44674)
+32 Plasma (4467C)
+33 Flash (44684)
+34 Clutz (4468C)
+35 MtrDrve (44694)
+36 [2B]Killer (4469C)
+37 [2C]Killer (446A4)
+38 [2D]Killer (446AC)
+39 [2E]Killer (446B4)
+40 Shield (446BC)
+41 Death (446C4)
+42 Hbrnate (446CC)
+43 Dream (446D4)
+44 Counter (446DC)
+45 Reflect (446E4)
+46 MinHand (446EC)
+47 Helmet (446F4)
+48 Life (446FC)
+49 Vaccine (44704)
+50 HiSpeed (4470C)
+51 [2B]Change (44714)
+52 [2C]Change (4471C)
+53 [2D]Change (44724)
+54 [2E]Change (4472C)
+55 [1C]Change (44734)
+56 [2B]Block (4473C)
+57 [2C]Block (44744)
+58 [2D]Block (4474C)
+59 [2E]Block (44754)
+
+SOUND TEST — 26 titles, sound ID mapping not yet verified
+01 Lil' Monster (45C1A)
+02 PoP Forest (45C2A)
+03 Tan Field (45C3A)
+04 Little battle (45C4A)
+05 Aloe Lake (45C5A)
+06 Wave battle (45C6A)
+07 Pin Desert (45C7A)
+08 Burning battle (45C8A)
+09 Mt. Coral (45C9A)
+10 Moon battle (45CAA)
+11 Next world (45CBA)
+12 Gene battle (45CCA)
+13 Arena (45CDA)
+14 Cool battle (45CEA)
+15 Battle Kids (45CFA)
+16 Victory (45D0A)
+17 Continue (45D1A)
+18 Olive town (45D2A)
+19 Mini Car GP (45D3A)
+20 GEMROKU (45D4A)
+21 Trolling (45D5A)
+22 Shuffle (45D6A)
+23 Dream hour (45D7A)
+24 You got monster (45D8A)
+25 Ending (45D9A)
+26 Good ending (45DAA)

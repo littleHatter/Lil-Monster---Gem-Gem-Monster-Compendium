@@ -1,0 +1,59 @@
+﻿Number,English monster name,Japanese monster name,English quote,Japanese quote,English ROM offset,Japanese ROM offset,English encoded bytes,Japanese encoded bytes,Romanised reading,Approximate meaning or sound
+1,Marion,マリオン,Ack,マオマオ,0x45af8,0x46172,01 33 3b 00,f0 01 1f 05 1f 05,Mao mao,
+2,Ace,エース,Ooff,オーエス,0x45afd,0x46179,0f 3f 36 36,f0 01 05 51 04 0d,Ōesu,
+3,Kelly,キリー,Ugh,チッチッ,0x45b02,0x46180,15 37 38 00,f0 01 11 32 11 32,Chitchi,"Tsk, tsk."
+4,Libby,ラビィ,Rrrr,アンアン,0x45b07,0x46187,12 42 42 42,f0 01 01 2e 01 2e,An an,
+5,Buster,バスター,Argh,フミフミ,0x45b0c,0x4618e,01 42 37 38,f0 01 1c 20 1c 20,Fumi fumi,Stepping or kneading sound.
+6,Bas,バックス,Eeek,ハロハロ,0x45b11,0x46195,05 35 35 3b,f0 01 1a 2b 1a 2b,Haro haro,
+7,Giran,ギラン,Mmff,ギラギラ,0x45b16,0x4619c,0d 3d 36 36,f0 01 39 27 39 27,Gira gira,Glaring or glittering.
+8,Guran,グラン,Ahhh,エホエホ,0x45b1b,0x461a3,01 38 38 38,f0 01 04 1e 04 1e,Eho eho,Coughing sound.
+9,Patran,バトラン,Fooy,バルバル,0x45b20,0x461aa,06 3f 3f 49,f0 01 47 29 47 29,Baru baru,
+10,Loover,ルーパー,Blah,まぽーん,0x45b25,0x461b1,02 3c 31 38,f0 00 1f 50 51 2e,Mapōn,
+11,Harry,ハーリー,Eerr,ツクツク,0x45b2a,0x461b8,05 35 42 42,f0 01 12 08 12 08,Tsuku tsuku,
+12,Zubada,ズバダン,Gerr,ズバズバ,0x45b2f,0x461bf,07 35 42 42,f0 01 3f 47 3f 47,Zuba zuba,Slashing or emphatic sound.
+13,Tongo,ドンゴ,Care,ドンドン,0x45b34,0x461c6,03 31 42 35,f0 01 46 2e 46 2e,Don don,Pounding sound.
+14,Icarus,イカロス,Easy,カルカル,0x45b39,0x461cd,05 31 43 49,f0 01 06 29 06 29,Karu karu,
+15,Argon,アルゴン,Argh,ガギャー,0x45b3e,0x461d4,01 42 37 38,f0 01 38 39 2f 51,Gagyā,
+16,Isarko,イサリコ,Waaa,ランラン,0x45b43,0x461db,17 31 31 31,f0 01 27 2e 27 2e,Ran ran,Cheerful humming.
+17,Isarmi,イサリミ,Okay,オッケー,0x45b48,0x461e2,0f 3b 31 49,f0 01 05 32 09 51,Okkē,Okay.
+18,Isarie,イサリエ,Yaa,がぁお,0x45b4d,0x461e9,19 31 31 00,f0 00 38 33 05,Gāo,Roar-like cry.
+19,Pocky,ポッキー,Ouch,にゃう,0x45b52,0x461ef,0f 45 33 38,f0 00 16 2f 03,Nyau,Meow-like cry.
+20,Ulan,ウラン,Yuk,ミャフ,0x45b57,0x461f5,19 45 3b 00,f0 01 20 2f 1c,Myafu,
+21,Rob,ロップ,Yerg,わきゅっ,0x45b5c,0x461fb,19 35 42 37,f0 00 2c 07 30 32,Wakyu,
+22,Hot,ホット,Slow,ほかほか,0x45b61,0x46202,13 3c 3f 47,f0 00 1e 06 1e 06,Hoka hoka,Warm and cosy.
+23,Pot,ポット,Yow,トットン,0x45b66,0x46209,19 3f 47 00,f0 01 14 32 14 2e,Totton,
+24,Hat,ハット,RRrr,ハイヨー,0x45b6b,0x46210,12 12 42 42,f0 01 1a 02 26 51,Haiyō,Giddy-up.
+25,Mule,ミュール,Aaah,キラキラ,0x45b70,0x46217,01 31 31 38,f0 01 07 27 07 27,Kira kira,Sparkling.
+26,Macron,マカロン,Gerr,ポワポワ,0x45b75,0x4621e,07 35 42 42,f0 01 50 2c 50 2c,Powa powa,
+27,Art,アルト,Yike,キーン,0x45b7a,0x46225,19 39 3b 35,f0 01 07 51 2e,Kīn,High-pitched ringing sound.
+28,Mocco,モコ,Awww,カプカプ,0x45b7f,0x4622b,01 47 47 47,f0 01 06 4e 06 4e,Kapu kapu,Biting or snapping sound.
+29,Nube,ヌーベ,Hmmm,ボアーン,0x45b84,0x46232,08 3d 3d 3d,f0 01 4b 01 51 2e,Boān,
+30,Kabcho,ガバチョ,Ooow,バッフー,0x45b89,0x46239,0f 3f 3f 47,f0 01 47 32 1c 51,Baffū,
+31,Kalgon,カロゴン,Errr,ゴロゴロ,0x45b8e,0x46240,05 42 42 42,f0 01 3c 2b 3c 2b,Goro goro,Rumbling or rolling sound.
+32,Taurus,タウルス,Sssh,フシュー,0x45b93,0x46247,13 43 43 38,f0 01 1c 0c 30 51,Fushū,Hissing sound.
+33,Helion,ヘリオン,Broo,ブルーム,0x45b98,0x4624e,02 42 3f 3f,f0 01 49 29 51 21,Burūmu,
+34,Makmki,マキマキ,Tste,ぷにぷに,0x45b9d,0x46255,14 43 44 35,f0 00 4e 16 4e 16,Puni puni,Soft and squishy.
+35,Pipino,ピノピノ,Uhoh,パップゥ,0x45ba2,0x4625c,15 38 3f 38,f0 01 4c 32 4e 35,Pappū,
+36,Popoki,ポコポコ,Blah,ぱにぱに,0x45ba7,0x46263,02 3c 31 38,f0 00 4c 16 4c 16,Pani pani,
+37,Prop,プロペラ,Blek,ブブビビ,0x45bac,0x4626a,02 3c 35 3b,f0 01 49 49 48 48,Bubu bibi,
+38,Popper,ポッパー,Ehem,ミンミー,0x45bb1,0x46271,05 38 35 3d,f0 01 20 2e 20 51,Minmī,
+39,Tak,タック,Yow,タフタフ,0x45bb6,0x46278,19 3f 47 00,f0 01 10 1c 10 1c,Tafu tafu,
+40,Gyro,ギョロ,Ggaa,キロキロ,0x45bbb,0x4627f,07 37 31 31,f0 01 07 2b 07 2b,Kiro kiro,
+41,Pakkum,パックン,Aaha,あんぎゃ,0x45bc0,0x46286,01 31 38 31,f0 00 01 2e 39 2f,Angya,
+42,Niko,ニコ,Here,ヨイコラ,0x45bc5,0x4628d,08 35 42 35,f0 01 26 02 0a 27,Yoikora,Heave-ho!
+43,Elias,エリアス,Psha,チコチコ,0x45bca,0x46294,10 43 38 31,f0 01 11 0a 11 0a,Chiko chiko,
+44,Image,イマージ,Eech,ムニムニ,0x45bcf,0x4629b,05 35 33 38,f0 01 21 16 21 16,Muni muni,"Soft, squishy texture."
+45,Wave,ウェーブ,Ahaa,エーハー,0x45bd4,0x462a2,01 38 31 31,f0 01 04 51 1a 51,Ēhā,
+46,Ribbon,リボン,Owie,ルリルリ,0x45bd9,0x462a9,0f 47 39 35,f0 01 29 28 29 28,Ruri ruri,
+47,Piyo,ピヨ,Yohh,ピピピッ,0x45bde,0x462b0,19 3f 38 38,f0 01 4d 4d 4d 32,Pipipi,Chirping sound.
+48,Ferio,フェリオ,Uugh,クォーン,0x45be3,0x462b7,15 45 37 38,f0 01 08 37 51 2e,Kwōn,
+49,Hebo,ヘボ,Hehe,へめへめ,0x45be8,0x462be,08 35 38 35,f0 00 1d 22 1d 22,Heme heme,
+50,Gizmo,ギズモ,Baah,ジーグー,0x45bed,0x462c5,02 31 31 38,f0 01 3e 51 3a 51,Jīgū,
+51,Kromar,クロマル,Yarg,ヤーム,0x45bf2,0x462cc,19 31 42 37,f0 01 24 51 21,Yāmu,
+52,Cupee,クーピィ,Psss,くるる,0x45bf7,0x462d2,10 43 43 43,f0 00 08 29 29,Kururu,
+53,Kabara,キャバラ,Blek,ラルルー,0x45bfc,0x462d8,02 3c 35 3b,f0 01 27 29 29 51,Rarurū,
+54,Akua,アクア,Poow,パワーン,0x45c01,0x462df,10 3f 3f 47,f0 01 4c 2c 51 2e,Pawān,
+55,Gajul,ガジュール,Owie,ゴゴゴゴ,0x45c06,0x462e6,0f 47 39 35,f0 01 3c 3c 3c 3c,Gogogogo,Deep rumbling sound.
+56,Tricky,トリッキー,Yaaa,キュキー,0x45c0b,0x462ed,19 31 31 31,f0 01 07 30 07 51,Kyukī,
+57,Spider,サイダー,Yow,さいだぁ,0x45c10,0x462f4,19 3f 47 00,f0 00 0b 02 42 33,Saidā,Cider (its Japanese name).
+58,Copini,コピーニー,Gaaa,キシャー,0x45c15,0x462fb,07 31 31 31,f0 01 07 0c 2f 51,Kishā,Hissing cry.

@@ -1,0 +1,7 @@
+Hardware presentation update from v3.2.
+1566 existing monster PNGs audited; 48 secondary palette exceptions resolved (Harry and Isarko).
+7830 alternative PNGs generated. Original PNG bytes preserved.
+1095 displayed image references checked against original PNGs and connected to selector.
+Session storage persistence is best-effort on file:// browsers.
+GEMROKU mapping follows approved reference sheet; remaining screenshot pose mismatch not independently resolved. No animation timing changes.
+Other gameplay and editorial updates deferred.

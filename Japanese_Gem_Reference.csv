@@ -1,0 +1,61 @@
+﻿Gem ID,Official English name,Japanese name (decoded),Approximate English equivalent,ROM offset,Raw bytes,Verification
+00,Rocker,いわおとし,Rock Drop,444F8,f0 00 02 2c 05 14 0c 00 00 f4,Decoded kana
+01,Poop,うんち,Poop,44502,f0 00 03 2e 11 00 00 00 00 f4,Decoded kana
+02,XLaser,Xレーザー,X Laser,4450C,f0 02 18 f0 01 2a 51 3d 51 00 00 f4,Prefix visually verified
+03,Powder,かふん,Pollen,44518,f0 00 06 1c 2e 00 00 00 00 f4,Decoded kana
+04,Kick,キック,Kick,44522,f0 01 07 32 08 00 00 00 00 f4,Decoded kana
+05,Vampire,きゅうけつ,Bloodsucking,4452C,f0 00 07 30 03 09 12 00 00 f4,Decoded kana
+06,Copy,コピー,Copy,44536,f0 01 0a 4d 51 00 00 00 00 f4,Decoded kana
+07,Combat,コンバート,Convert,44540,f0 01 0a 2e 47 51 14 00 00 f4,Decoded kana
+08,Combo,コンボ,Combo,4454A,f0 01 0a 2e 4b 00 00 00 00 f4,Decoded kana
+09,GemWave,ジェムウェーブ,Gem Wave,44554,f0 01 3e 36 21 03 36 51 49 f4,Decoded kana
+0A,Virus,ウィルス,Virus,4455E,f0 01 03 34 29 0d 00 00 00 f4,Decoded kana
+0B,Hi Kick,ジャンプキック,Jump Kick,44568,f0 01 3e 2f 2e 4e 07 32 08 f4,Decoded kana
+0C,Stun,スタンショット,Stun Shot,44572,f0 01 0d 10 2e 0c 31 32 14 f4,Decoded kana
+0D,HedButt,ずつき,Headbutt,4457C,f0 00 3f 12 07 00 00 00 00 f4,Decoded kana
+0E,Sword,ソード,Sword,44586,f0 01 0f 51 46 00 00 00 00 f4,Decoded kana
+0F,Bio,バイオ,Bio,44590,f0 01 47 02 05 00 00 00 00 f4,Decoded kana
+10,Charm,チャーム,Charm,4459A,f0 01 11 2f 51 21 00 00 00 f4,Decoded kana
+11,UHF,ちょうおんぱ,Ultrasound,445A4,f0 00 11 31 03 05 2e 4c 00 f4,Decoded kana
+12,Nail,つめ,Claw,445AE,f0 00 12 22 00 00 00 00 00 f4,Decoded kana
+13,Spinout,テイルスピン,Tail Spin,445B8,f0 01 13 02 29 0d 4d 2e 00 f4,Decoded kana
+14,Poison,どく,Poison,445C2,f0 00 46 08 00 00 00 00 00 f4,Decoded kana
+15,Remedy,どくけし,Antidote,445CC,f0 00 46 08 09 0c 00 00 00 f4,Decoded kana
+16,Drgnscl,ドラゴスケイル,Drago Scale,445D6,f0 01 46 27 3c 0d 09 02 29 f4,Decoded kana
+17,Needle,はり,Needle,445E0,f0 00 1a 28 00 00 00 00 00 f4,Decoded kana
+18,Punch,パンチ,Punch,445EA,f0 01 4c 2e 11 00 00 00 00 f4,Decoded kana
+19,Powerfl,ばんのうやく,Panacea,445F4,f0 00 47 2e 19 03 24 08 00 f4,Decoded kana
+1A,Hammer,ハンマー,Hammer,445FE,f0 01 1a 2e 1f 51 00 00 00 f4,Decoded kana
+1B,Heal,ヒール,Heal,44608,f0 01 1b 51 29 00 00 00 00 f4,Decoded kana
+1C,Healx2,ドヒール,Do Heal,44612,f0 01 46 1b 51 29 00 00 00 f4,Decoded kana
+1D,Healx4,バリヒール,Bari Heal,4461C,f0 01 47 28 1b 51 29 00 00 f4,Decoded kana
+1E,Catcher,ひっかき,Scratch,44626,f0 00 1b 32 06 07 00 00 00 f4,Decoded kana
+1F,Dowser,ぶちまけ,Splash / Scatter,44630,f0 00 49 11 1f 09 00 00 00 f4,Decoded kana
+20,Plasma,プラズマ,Plasma,4463A,f0 01 4e 27 3f 1f 00 00 00 f4,Decoded kana
+21,Flash,フラッシュ,Flash,44644,f0 01 1c 27 32 0c 30 00 00 f4,Decoded kana
+22,Clutz,へぼへぼ,Clumsy,4464E,f0 00 1d 4b 1d 4b 00 00 00 f4,Decoded kana
+23,MtrDrve,メテオドライブ,Meteor Drive,44658,f0 01 22 13 05 46 27 02 49 f4,Decoded kana
+24,♠Killer,♠キラー,♠ Killer,44662,f0 02 13 f0 01 07 27 51 00 00 00 f4,Suit/star inferred from matching English gem IDs
+25,♥Killer,♥キラー,♥ Killer,4466E,f0 02 08 f0 01 07 27 51 00 00 00 f4,Suit/star inferred from matching English gem IDs
+26,♣Killer,♣キラー,♣ Killer,4467A,f0 02 03 f0 01 07 27 51 00 00 00 f4,Suit/star inferred from matching English gem IDs
+27,♦Killer,♦キラー,♦ Killer,44686,f0 02 04 f0 01 07 27 51 00 00 00 f4,Suit/star inferred from matching English gem IDs
+28,Shield,シールド,Shield,44692,f0 01 0c 51 29 46 00 00 00 f4,Decoded kana
+29,Death,デス,Death,4469C,f0 01 45 0d 00 00 00 00 00 f4,Decoded kana
+2A,Hbrnate,とうみん,Hibernation,446A6,f0 00 14 03 20 2e 00 00 00 f4,Decoded kana
+2B,Dream,ねつぼうそう,Fever Frenzy,446B0,f0 00 18 12 4b 03 0f 03 00 f4,Decoded kana
+2C,Counter,はんげき,Counterattack,446BA,f0 00 1a 2e 3b 07 00 00 00 f4,Decoded kana
+2D,Reflect,はんしゃばん,Reflector,446C4,f0 00 1a 2e 0c 2f 47 2e 00 f4,Decoded kana
+2E,MinHand,ぶんしん,Double,446CE,f0 00 49 2e 0c 2e 00 00 00 f4,Decoded kana
+2F,Helmet,ヘルメット,Helmet,446D8,f0 01 1d 29 22 32 14 00 00 f4,Decoded kana
+30,Life,ライフ,Life,446E2,f0 01 27 02 1c 00 00 00 00 f4,Decoded kana
+31,Vaccine,ワクチン,Vaccine,446EC,f0 01 2c 08 11 2e 00 00 00 f4,Decoded kana
+32,HiSpeed,2ばいそく,Double Speed,446F6,f0 02 1f f0 00 47 02 0f 08 00 00 f4,Prefix visually verified
+33,♠Change,♠チェンジ,♠ Change,44702,f0 02 13 f0 01 11 36 2e 3e 00 00 f4,Suit/star inferred from matching English gem IDs
+34,♥Change,♥チェンジ,♥ Change,4470E,f0 02 08 f0 01 11 36 2e 3e 00 00 f4,Suit/star inferred from matching English gem IDs
+35,♣Change,♣チェンジ,♣ Change,4471A,f0 02 03 f0 01 11 36 2e 3e 00 00 f4,Suit/star inferred from matching English gem IDs
+36,♦Change,♦チェンジ,♦ Change,44726,f0 02 04 f0 01 11 36 2e 3e 00 00 f4,Suit/star inferred from matching English gem IDs
+37,★Change,★チェンジ,★ Change,44732,f0 02 1c f0 01 11 36 2e 3e 00 00 f4,Suit/star inferred from matching English gem IDs
+38,♠Block,♠バリア,♠ Barrier,4473E,f0 02 13 f0 01 47 28 01 00 00 00 f4,Suit/star inferred from matching English gem IDs
+39,♥Block,♥バリア,♥ Barrier,4474A,f0 02 08 f0 01 47 28 01 00 00 00 f4,Suit/star inferred from matching English gem IDs
+3A,♣Block,♣バリア,♣ Barrier,44756,f0 02 03 f0 01 47 28 01 00 00 00 f4,Suit/star inferred from matching English gem IDs
+3B,♦Block,♦バリア,♦ Barrier,44762,f0 02 04 f0 01 47 28 01 00 00 00 f4,Suit/star inferred from matching English gem IDs

@@ -1,0 +1,115 @@
+﻿Number,Official English name,Official Japanese name,Approximate romanisation,Official Japanese biography,English translation,Name ROM offset,Biography ROM offset
+1,Marion,マリオン,Marion,"いつもげんきな いたずらっこ
+ひとなつっこく みんなのにんきもの","An energetic little prankster, always friendly and popular with everyone.",0x4476e,0x4b5c4
+2,Ace,エース,Ace,"みためはキザにみえるが じつは
+なみだもろい","He looks pretentious, but is actually easily moved to tears.",0x44777,0x4b5e9
+3,Kelly,キリー,Killy / Kirry,"いじわる
+だけどラビィにだけはやさしい","Mean-spirited, but kind only to Rabby.",0x44780,0x4b608
+4,Libby,ラビィ,Rabby,"あまえんぼうの なきむし
+ほんとうはたたかいたくない",A spoiled crybaby who really doesn't want to fight.,0x44789,0x4b624
+5,Buster,バスター,Buster,"おちつきがない
+おしゃべりがだいすき",Restless and loves to chatter.,0x44792,0x4b643
+6,Bas,バックス,Backs / Bucks,"じゅんしんむくなモンスター
+ほかのモンスターにもにんきがある","A pure-hearted monster, popular with the other monsters too.",0x4479b,0x4b65a
+7,Giran,ギラン,Giran,"たたかうことがだいすき
+まけずぎらいでいじっぱり","Loves fighting, hates losing and is stubborn.",0x447a4,0x4b683
+8,Guran,グラン,Gran,"バトランのでしとしてしたっているが
+バトランはみとめていない","Looks up to Batran as his master, but Batran does not acknowledge him as a pupil.",0x447ad,0x4b6a0
+9,Patran,バトラン,Batran,"ここうのせんしをきどっているが
+じょうにもろいところがある","Acts like a proud, solitary warrior, but is easily moved by emotion.",0x447b6,0x4b6c7
+10,Loover,ルーパー,Looper,"エサをゆっくりあじわいながらたべる
+おっとりしたモンスター",An easygoing monster that takes its time savouring its food.,0x447bf,0x4b6e9
+11,Harry,ハーリー,Harley,"ふだんはおとなしいが おこらせると
+てがつけられなくなる","Usually gentle, but becomes impossible to handle when angered.",0x447c8,0x4b70f
+12,Zubada,ズバダン,Zubadan,"みためとはちがい あまりたたかいを
+このまない へいわしゅぎしゃ","Despite his appearance, he is a pacifist who does not much care for fighting.",0x447d1,0x4b730
+13,Tongo,ドンゴ,Dongo,"ふだんはボーッとしているが なにか
+はじめると とつぜんはりきりだす","Usually absent-minded, but suddenly becomes enthusiastic once he starts something.",0x447da,0x4b755
+14,Icarus,イカロス,Icarus,"せいそくすうのすくない きちょうな
+モンスター せいかくはなぞ",A rare and valuable monster with a small population. His personality is a mystery.,0x447e3,0x4b780
+15,Argon,アルゴン,Argon,"きょうぼうだが クールジョーの
+めいれいには したがう","Ferocious, but obeys Cool Joe's orders.",0x447ec,0x4b7a6
+16,Isarko,イサリコ,Isariko,"にんげんにあこがれている
+（モンスター）というとおこる",Longs to be human. Gets angry when called a monster.,0x447f5,0x4b7ca
+17,Isarmi,イサリミ,Isarimi,"せいぎのみかただとかってにいっている
+だけどたたかいかたはフェアじゃない","Calls himself a champion of justice, but does not fight fairly.",0x447fe,0x4b7f0
+18,Isarie,イサリエ,Isarie,"これはヌイグルミではない みために
+だまされると いたいめにあう",This is no stuffed toy. Let its appearance fool you and you'll regret it.,0x44807,0x4b81d
+19,Pocky,ポッキー,Pocky,"すぐにひとになつくかわいいヤツ
+すばしっこくてめがはなせない",A cute little fellow who quickly warms to people. So nimble that you can't take your eyes off him.,0x44810,0x4b846
+20,Ulan,ウラン,Uran / Ulan,"ちのうがたかく すこしくらいなら
+にんげんのことばをりかいするらしい",Highly intelligent; apparently understands a little human speech.,0x44819,0x4b86b
+21,Rob,ロップ,Lop / Rop,"かわいくみえるが じつはもうオトナ
+ジェムバトルもだいすきだ","Looks cute, but is actually already an adult. Loves gem battles too.",0x44822,0x4b892
+22,Hot,ホット,Hot,"ゆきやまのおくちにせいそくしている
+ねるのがだいすき",Lives deep in snowy mountains. Loves sleeping.,0x4482b,0x4b8b9
+23,Pot,ポット,Pot,"どうくつないにせいそくしているため
+ほかのモンスターにしりあいがいない","Lives inside caves, so has no acquaintances among the other monsters.",0x44834,0x4b8d8
+24,Hat,ハット,Hat,"ぼうしがないと そとへでてこない
+じつは・・・といううわさがある",Won't go outside without his hat. Rumour has it that actually…,0x4483d,0x4b904
+25,Mule,ミュール,Mule,"きれいなこころのもちぬしにだけ
+そのすがたをみることができる",Only those with a pure heart can see his form.,0x44846,0x4b929
+26,Macron,マカロン,Macaron,"おっとりしたせいかく
+ものごとをふかくかんがえない",Has an easygoing personality and does not think deeply about things.,0x4484f,0x4b94c
+27,Art,アルト,Alto / Art,"めずらしくさむさにつよいモンスター
+クールジョーがだいきらい",An unusually cold-resistant monster. Absolutely hates Cool Joe.,0x44858,0x4b96a
+28,Mocco,モコ,Moko,"まだまだけいけんぶそくなモンスター
+けっこうこれでもがんばりやさん","Still a very inexperienced monster, but quite a hard worker nevertheless.",0x44861,0x4b991
+29,Nube,ヌーベ,Noobay / Nube,"ジェムのつかいかたをまだよくりかい
+していない だれかおしえてあげて","Doesn't yet understand how to use gems very well. Someone, please teach him.",0x4486a,0x4b9b9
+30,Kabcho,ガバチョ,Gabacho,"たべることこそがいきがい
+ジェムをたべてしまうこともある",Eating is his reason for living. Sometimes he even eats gems.,0x44873,0x4b9e2
+31,Kalgon,カロゴン,Karogon / Calogon,"じつはもう かなりのおとしより
+バトルはもういんたいしたいらしい",Actually quite elderly already. Apparently wants to retire from battling.,0x4487c,0x4ba05
+32,Taurus,タウルス,Taurus,"せいかくはきょうぼう
+おこらせないほうがよい",Ferocious by nature. Best not to anger him.,0x44885,0x4ba2c
+33,Helion,ヘリオン,Helion,"つねに（つよくなりたい！）とおもって
+いる そだてがいのあるモンスター",Always wants to become stronger! A monster worth raising.,0x4488e,0x4ba47
+34,Makmki,マキマキ,Makimaki,"みずべにおおくせいそくしている
+（うんち）といわれるとおこる",Often found near water. Gets angry when called poop.,0x44897,0x4ba79
+35,Pipino,ピノピノ,Pinopino,"てんきのよいあたたかいひにだけ
+そとにでてくる",Only comes outside on warm days with fine weather.,0x448a0,0x4baa2
+36,Popoki,ポコポコ,Pokopoko,"バトルセンスはバツグン！
+なぜここまでつよくなれたのか？",Has exceptional battle sense! How did he become this strong?,0x448a9,0x4babe
+37,Prop,プロペラ,Propeller,"ひこうりょくをいかしたスピーディーな
+たたかいをとくいとする",Excels at fast-paced battles that take advantage of his flying ability.,0x448b2,0x4bae3
+38,Popper,ポッパー,Popper,"はんしょくりょくがたかく なかま
+どうしのだんけつがかたい","Breeds rapidly, and members of its kind are closely united.",0x448bb,0x4bb0a
+39,Tak,タック,Tack / Tuck,"タウルスのライバル
+ぼうぎょけいにすぐれている",Taurus's rival. Excels at defensive techniques.,0x448c4,0x4bb2c
+40,Gyro,ギョロ,Gyoro,"クールジョーのペットモンスター
+ルールむしのバトルをする",Cool Joe's pet monster. Fights without regard for the rules.,0x448cd,0x4bb4c
+41,Pakkum,パックン,Pakkun,"できればかかわりたくないと
+みんながおもっている",Everyone would rather avoid having anything to do with him.,0x448d6,0x4bb77
+42,Niko,ニコ,Niko,"すべてのどうさがオヤジくさい
+においもちょっとキツイ",Everything he does is reminiscent of an old man. His smell is a little strong too.,0x448df,0x4bb94
+43,Elias,エリアス,Elias,"もとはほかのほしにすんでいた
+といわれるエイリアンモンスター",An alien monster said to have originally lived on another planet.,0x448e8,0x4bbb9
+44,Image,イマージ,Image,"かんじょうをおもてにださない
+ブキミなやつ",An eerie fellow who never outwardly displays his emotions.,0x448f1,0x4bbde
+45,Wave,ウェーブ,Wave,"せかいいちカッコイイとかってに
+おもいこんでいる",Convinced he is the coolest in the world.,0x448fa,0x4bbfa
+46,Ribbon,リボン,Ribbon,"たたかいはすきではないが
+やられたらやりかえす","Doesn't like fighting, but will fight back if attacked.",0x44903,0x4bc1b
+47,Piyo,ピヨ,Piyo,"ジェムバトルをゲームのように
+たのしんでいるスゴイやつ",An amazing fellow who enjoys gem battles as though they were a game.,0x4490c,0x4bc37
+48,Ferio,フェリオ,Ferio,"でんせつのヒーロー
+ぜひともなかよくなりたいヤツだ",A legendary hero. A fellow you would definitely want to befriend.,0x44915,0x4bc61
+49,Hebo,ヘボ,Hebo,まったくなにもかんがえてない,Doesn't think about anything at all.,0x4491e,0x4bc85
+50,Gizmo,ギズモ,Gizmo,"どのモンスターよりもきょうぼうで
+おそろしくきけんなあくまだ！","More ferocious than any other monster, a frighteningly dangerous demon!",0x44927,0x4bc96
+51,Kromar,クロマル,Kuromaru,"ドライ クール ざんにん キザ
+ナルシスト そしてつよい！","Dry, cool, cruel, pretentious, narcissistic — and strong!",0x44930,0x4bcbe
+52,Cupee,クーピィ,Coopy / Kupi,"おくびょうだが いつかつよく
+なりたいとおもっている","Timid, but hopes to become strong someday.",0x44939,0x4bce6
+53,Kabara,キャバラ,Kyabara / Cabara,"きけんがせまると まるくなって
+ほのおのようにゆれる","When danger approaches, curls into a ball and sways like a flame.",0x44942,0x4bd05
+54,Akua,アクア,Aqua,"およぐスピードはモンスターの
+なかでもさいそくといわれる",Said to be the fastest swimmer among monsters.,0x4494b,0x4bd24
+55,Gajul,ガジュール,Gajur / Gajule,"きしょうがあらく おこりっぽい
+たたかいこそいきがいだ！",Has a rough temper and is easily angered. Fighting is his reason for living!,0x44954,0x4bd4d
+56,Tricky,トリッキー,Tricky,みのこなしがはやく いつもあかるい,Quick in his movements and always cheerful.,0x4495d,0x4bd6e
+57,Spider,サイダー,Cider,"なまいき じしんたっぷり
+なつきにくい","Cheeky, brimming with confidence and slow to warm to others.",0x44966,0x4bd82
+58,Copini,コピーニー,Copini,"いっけんかわいらしいが じつは
+せいかくがあらく むくち","Looks cute at first glance, but is actually rough-tempered and taciturn.",0x4496f,0x4bd9a

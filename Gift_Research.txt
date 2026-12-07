@@ -1,0 +1,5 @@
+English ROM static analysis
+Paper Crane: item dispatch index 10 (0x9EAF + 20), CPU $6146, ROM 0xA146. Reads opponent D1D7; random below 5 rejects; table 0xB5B7 (58 entries); FF rejects; increments gem count at D664 + ID, capped at nine; message 0x1B8.
+Sketch Book: item dispatch index 6, ROM 0x9F33; checks event mapping at 0xB5F1 and flag array DED6 before ordinary random outcome. At 0x9F80: 0-3 reject, 4-6 Shuriken, 7-8 Plane, 9 Crane. Uniform RNG assumption; no emulator testing. GEMROKU prize table not yet identified.
+
+Regional comparison: 58 bytes at English 0xB5B7 and Japanese 0xB670 identical. Adjacent 58-byte event mapping (English 0xB5F1 / Japanese 0xB6AA) also identical. Japanese reward routine at 0xA219 uses random threshold 5 and table CPU $7670; FF rejects. Copini reward is programmed but inaccessible in ordinary play per gameplay report.

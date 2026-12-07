@@ -1,0 +1,46 @@
+﻿Screen ID (hex),Area label,State zero item,State nonzero item,State zero item ID,State nonzero item ID,ROM offset,Area label table offset,Area message ID,Area text offset,Notes
+00,Pop Forest,Orange,EmptCan,03,08,00B45D,00B319,0087,044A05,Table assignment; not independently emulator tested.
+01,Arena,None,None,FF,FF,00B45F,00B31B,0088,044A10,Table assignment; not independently emulator tested.
+02,Tan Field,Orange,EmptCan,03,08,00B461,00B31D,0089,044A1B,Table assignment; not independently emulator tested.
+03,Tan Field,Orange,EmptCan,03,08,00B463,00B31F,0089,044A1B,Table assignment; not independently emulator tested.
+04,Tan Field,Orange,EmptCan,03,08,00B465,00B321,0089,044A1B,Table assignment; not independently emulator tested.
+05,Tan Field,Orange,EmptCan,03,08,00B467,00B323,0089,044A1B,Table assignment only; special events can override pending item.
+06,Aloe Lake,Aloe,Battery,12,05,00B469,00B325,008A,044A26,Table assignment; not independently emulator tested.
+07,Aloe Lake,Aloe,Battery,12,05,00B46B,00B327,008A,044A26,Table assignment; not independently emulator tested.
+08,Aloe Lake,Aloe,Battery,12,05,00B46D,00B329,008A,044A26,Table assignment; not independently emulator tested.
+09,Aloe Lake,Aloe,Battery,12,05,00B46F,00B32B,008A,044A26,Table assignment; not independently emulator tested.
+0A,Aloe Lake,Aloe,Battery,12,05,00B471,00B32D,008A,044A26,Table assignment; not independently emulator tested.
+0B,Aloe Lake,Aloe,Battery,12,05,00B473,00B32F,008A,044A26,Table assignment; not independently emulator tested.
+0C,Pin Desert,BeefCan,CornCan,01,02,00B475,00B331,008B,044A31,Table assignment only; special events can override pending item.
+0D,Pin Desert,BeefCan,CornCan,01,02,00B477,00B333,008B,044A31,Table assignment; not independently emulator tested.
+0E,Pin Desert,BeefCan,CornCan,01,02,00B479,00B335,008B,044A31,Table assignment only; special events can override pending item.
+0F,Pin Desert,BeefCan,CornCan,01,02,00B47B,00B337,008B,044A31,Table assignment only; special events can override pending item.
+10,Mt. Coral,Coral,Shurken,11,0B,00B47D,00B339,008C,044A3C,Table assignment; not independently emulator tested.
+11,Mt. Coral,Coral,Shurken,11,0B,00B47F,00B33B,008C,044A3C,Table assignment; not independently emulator tested.
+12,Mt. Coral,Coral,Shurken,11,0B,00B481,00B33D,008C,044A3C,Table assignment; not independently emulator tested.
+13,Mt. Coral,Coral,Shurken,11,0B,00B483,00B33F,008C,044A3C,Table assignment; not independently emulator tested.
+14,Mt. Coral,Coral,Shurken,11,0B,00B485,00B341,008C,044A3C,Table assignment only; special events can override pending item.
+15,Sprl Wood,BeefCan,DietJam,01,13,00B487,00B343,008D,044A47,Table assignment; not independently emulator tested.
+16,Sprl Wood,BeefCan,DietJam,01,13,00B489,00B345,008D,044A47,Table assignment; not independently emulator tested.
+17,Sprl Wood,BeefCan,DietJam,01,13,00B48B,00B347,008D,044A47,Table assignment; not independently emulator tested.
+18,Sprl Wood,BeefCan,DietJam,01,13,00B48D,00B349,008D,044A47,Table assignment; not independently emulator tested.
+19,Sprl Wood,BeefCan,DietJam,01,13,00B48F,00B34B,008D,044A47,Table assignment; not independently emulator tested.
+1A,Sprl Wood,BeefCan,DietJam,01,13,00B491,00B34D,008D,044A47,Table assignment; not independently emulator tested.
+1B,Sprl Wood,BeefCan,DietJam,01,13,00B493,00B34F,008D,044A47,Table assignment; not independently emulator tested.
+1C,Sprl Wood,BeefCan,DietJam,01,13,00B495,00B351,008D,044A47,Table assignment; not independently emulator tested.
+1D,Sprl Wood,BeefCan,DietJam,01,13,00B497,00B353,008D,044A47,Table assignment; not independently emulator tested.
+1E,Sprl Wood,BeefCan,DietJam,01,13,00B499,00B355,008D,044A47,Table assignment; not independently emulator tested.
+1F,Sprl Wood,BeefCan,DietJam,01,13,00B49B,00B357,008D,044A47,Table assignment; not independently emulator tested.
+20,Sprl Wood,BeefCan,DietJam,01,13,00B49D,00B359,008D,044A47,Table assignment; not independently emulator tested.
+21,[control]B twn,None,None,FF,FF,00B49F,00B35B,008E,044A52,Table assignment; not independently emulator tested.
+22,Gem School,None,None,FF,FF,00B4A1,00B35D,008F,044A5F,Table assignment; not independently emulator tested.
+23,Goods Shop,None,None,FF,FF,00B4A3,00B35F,0090,044A6A,Table assignment; not independently emulator tested.
+24,Este salon,None,None,FF,FF,00B4A5,00B361,0091,044A75,Table assignment; not independently emulator tested.
+25,Olive Town,EmptCan,SketchB,08,06,00B4A7,00B363,0092,044A80,Table assignment; not independently emulator tested.
+26,Sprl Wood,None,None,FF,FF,00B4A9,00B365,008D,044A47,Table assignment; not independently emulator tested.
+27,Can world,None,None,FF,FF,00B4AB,00B367,0093,044A8B,Table assignment; not independently emulator tested.
+28,GemRock,None,None,FF,FF,00B4AD,00B369,00AB,044BB9,Table assignment; not independently emulator tested.
+29,Tan Field,Orange,EmptCan,03,08,00B4AF,00B36B,0089,044A1B,Table assignment only; special events can override pending item.
+2A,Aloe Lake,Aloe,Battery,12,05,00B4B1,00B36D,008A,044A26,Table assignment only; special events can override pending item.
+2B,Pin Desert,BeefCan,CornCan,01,02,00B4B3,00B36F,008B,044A31,Table assignment only; special events can override pending item.
+2C,Mt. Coral,Coral,Shurken,11,0B,00B4B5,00B371,008C,044A3C,Table assignment only; special events can override pending item.

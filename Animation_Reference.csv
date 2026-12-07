@@ -1,0 +1,18 @@
+Sequence ID,Pose classification,ROM offset,Asset frame IDs,Ticks,Preview behaviour
+3,Idle,0x18ab3,F00 F03 F04 F03,15 15 15 15,Loop
+4,Battle idle,0x18ac4,F02 F05 F06 F05,15 15 15 15,Loop
+5,Walking,0x18ad5,F00 F07 F00 F08,13 13 13 13,Loop
+6,Cheer (area),0x18ae6,F00 F09,15 15,Single cycle; not full action
+7,Cheer (battle),0x18aef,F02 F09,15 15,Single cycle; not full action
+8,Eating (area),0x18af8,F00 F10 F00,13 13 13,Single cycle; not full action
+9,Eating (battle),0x18b05,F02 F11 F02,13 13 13,Single cycle; not full action
+10,Physical attack,0x18b12,F02 F12 F02,12 20 12,Single cycle; not full action
+11,Projectile attack,0x18b1f,F02 F13 F02,16 10 16,Single cycle; not full action
+12,Rear-facing A,0x18b2c,F14,40,Single cycle; not full action
+13,Rear-facing B,0x18b31,F15,40,Single cycle; not full action
+14,Jump A,0x18b36,F00 F16 F17 F00,8 24 8 8,Single cycle; not full action
+15,Jump B,0x18b47,F02 F18 F19 F02,8 24 8 8,Single cycle; not full action
+16,Reaction A,0x18b58,F00 F20,8 20,Single cycle; not full action
+17,Reaction B,0x18b61,F02 F21,8 20,Single cycle; not full action
+18,Sleeping A,0x18b6a,F22 F23,40 40,Loop
+19,Sleeping B,0x18b73,F24 F25,40 40,Loop

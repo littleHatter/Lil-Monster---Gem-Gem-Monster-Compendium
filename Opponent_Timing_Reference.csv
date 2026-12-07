@@ -1,0 +1,59 @@
+﻿Monster,ID hex,Type code,HP,Weight,Love,Additive attack,Gauge increment,Gauge updates from empty,Gauge updates with HiSpeed,Action delay initial counter,Action countdown updates (minimum 1),Action countdown updates with HiSpeed (minimum 1),Primary record ROM offset,Love ROM offset,Regional records identical,Deck composition
+Marion,00,0,110,18,28,14,1203,39,20,12960,130,65,0x28000,0x2820a,True,Kick ×4; Hi Kick ×2; Nail ×3; Spinout ×1; Needle ×4; Heal ×3; Catcher ×3
+Ace,01,0,150,16,32,16,1211,39,20,12240,123,62,0x28005,0x2820b,True,Kick ×2; Hi Kick ×4; Stun ×2; Spinout ×4; Punch ×3; Heal ×3; ♦Block ×2
+Kelly,02,0,360,45,80,40,1095,43,22,3600,36,18,0x2800a,0x2820c,True,Rocker ×3; Poop ×2; Powder ×2; Vampire ×2; HedButt ×4; Healx2 ×2; Dream ×3; Counter ×2
+Libby,03,1,100,12,20,10,1227,38,19,14400,144,72,0x2800f,0x2820d,True,Powder ×1; Kick ×4; Hi Kick ×2; Charm ×3; Nail ×4; Heal ×2; Catcher ×3; Clutz ×1
+Buster,04,1,280,25,56,28,1175,40,20,7920,80,40,0x28014,0x2820e,True,XLaser ×2; GemWave ×4; Hammer ×4; Healx2 ×3; MinHand ×4; HiSpeed ×3
+Bas,05,1,280,35,60,30,1135,41,21,7200,72,36,0x28019,0x2820f,True,Punch ×4; GemWave ×4; Kick ×4; Charm ×4; Shield ×4
+Giran,06,0,130,50,32,16,1075,43,22,12240,123,62,0x2801e,0x28210,True,Kick ×4; Hi Kick ×4; Nail ×4; Punch ×4; Life ×1; Catcher ×3
+Guran,07,0,200,70,44,22,995,47,24,10080,101,51,0x28023,0x28211,True,Hi Kick ×4; HedButt ×4; Spinout ×4; Punch ×4; Catcher ×3; Death ×1
+Patran,08,0,300,90,56,28,915,51,26,7920,80,40,0x28028,0x28212,True,Rocker ×2; Vampire ×2; Combo ×2; Poison ×2; Hi Kick ×2; Stun ×2; Spinout ×2; Hammer ×2; Heal ×2; Healx2 ×2
+Loover,09,1,100,20,20,10,1195,39,20,14400,144,72,0x2802d,0x28213,True,Hi Kick ×3; Nail ×4; Needle ×3; Punch ×4; Heal ×2; Catcher ×3; Clutz ×1
+Harry,0A,3,280,41,60,30,1111,42,21,7200,72,36,0x28032,0x28214,True,Vampire ×3; Combat ×4; Poison ×4; ♣Killer ×2; Dream ×3; Counter ×4
+Zubada,0B,2,310,65,64,32,1015,46,23,6480,65,33,0x28037,0x28215,True,Hi Kick ×4; Spinout ×4; Poison ×2; Healx2 ×2; ♠Killer ×1; ♠Block ×1; ♥Killer ×1; ♥Block ×1; ♣Killer ×1; ♣Block ×1; ♦Killer ×1; ♦Block ×1
+Tongo,0C,2,120,22,24,12,1187,39,20,13680,137,69,0x2803c,0x28216,True,Kick ×4; Hi Kick ×3; Nail ×4; Spinout ×3; Heal ×3; Catcher ×3
+Icarus,0D,2,340,38,72,36,1123,42,21,5040,51,26,0x28041,0x28217,True,Hi Kick ×3; Sword ×4; Spinout ×3; Hammer ×3; Heal ×2; Healx2 ×2; ♠Change ×1; ♥Change ×1; ♦Change ×1
+Argon,0E,2,400,54,84,42,1059,44,22,2880,29,15,0x28046,0x28218,True,Stun ×4; Catcher ×4; Spinout ×6; Shield ×2; Plasma ×4
+Isarko,0F,1,360,20,20,10,1195,39,20,14400,144,72,0x2804b,0x28219,True,Charm ×4; Sword ×4; Vampire ×4; ♥Killer ×1; ♠Killer ×1; ♣Killer ×1; ♠Block ×1; Vaccine ×2; Hbrnate ×2
+Isarmi,10,2,150,25,32,16,1175,40,20,12240,123,62,0x28050,0x2821a,True,Kick ×4; XLaser ×4; Sword ×3; Healx2 ×3; MtrDrve ×3; Life ×3
+Isarie,11,0,180,50,40,20,1075,43,22,10800,108,54,0x28055,0x2821b,True,Rocker ×4; Spinout ×4; Vampire ×3; Nail ×4; ♦Change ×2; Flash ×3
+Pocky,12,3,100,10,16,8,1235,38,19,15120,152,76,0x2805a,0x2821c,True,Kick ×2; Nail ×4; Punch ×3; Clutz ×4; Catcher ×4; Flash ×2; ♦Block ×1
+Ulan,13,3,180,20,36,18,1195,39,20,11520,116,58,0x2805f,0x2821d,True,Kick ×4; Nail ×2; Spinout ×2; Poison ×2; Punch ×3; Heal ×2; Catcher ×1; Dream ×4
+Rob,14,3,260,30,40,20,1155,40,20,10800,108,54,0x28064,0x2821e,True,Hi Kick ×4; Spinout ×4; Bio ×2; Charm ×3; Reflect ×2; Combat ×3; Healx2 ×1; Combo ×1
+Hot,15,2,300,45,64,32,1095,43,22,6480,65,33,0x28069,0x2821f,True,UHF ×4; Drgnscl ×1; ♠Killer ×1; ♥Killer ×1; ♣Killer ×1; ♦Killer ×1; Hbrnate ×4; MinHand ×2; HiSpeed ×3; ♥Block ×2
+Pot,16,3,140,20,32,16,1195,39,20,12240,123,62,0x2806e,0x28220,True,Kick ×4; GemWave ×2; Spinout ×3; Poison ×1; Punch ×4; Heal ×3; ♣Block ×3
+Hat,17,0,230,40,60,30,1115,42,21,7200,72,36,0x28073,0x28221,True,Punch ×4; Stun ×4; Healx4 ×2; Bio ×3; Dream ×2; HiSpeed ×3; Hammer ×2
+Mule,18,2,130,20,28,14,1195,39,20,12960,130,65,0x28078,0x28222,True,Powder ×2; Kick ×3; GemWave ×4; Hi Kick ×3; Spinout ×2; Heal ×3; Catcher ×3
+Macron,19,1,270,12,40,20,1227,38,19,10800,108,54,0x2807d,0x28223,True,Powder ×2; Kick ×2; Vampire ×3; Hi Kick ×3; Charm ×3; Heal ×3; Healx2 ×2; ♠Block ×2
+Art,1A,0,210,33,48,24,1143,41,21,9360,94,47,0x28082,0x28224,True,Kick ×2; UHF ×2; Nail ×3; Needle ×2; Punch ×3; Heal ×3; Clutz ×2; Reflect ×3
+Mocco,1B,1,160,30,36,18,1155,40,20,11520,116,58,0x28087,0x28225,True,XLaser ×1; Vampire ×3; Drgnscl ×1; Vaccine ×1; UHF ×4; Punch ×2; Heal ×2; Clutz ×2; Reflect ×4
+Nube,1C,1,600,250,64,32,275,168,84,6480,65,33,0x2808c,0x28226,True,Poop ×4; Clutz ×3; GemWave ×2; ♠Killer ×3; Dream ×3; Dowser ×3; Shield ×2
+Kabcho,1D,2,400,200,70,35,475,98,49,5400,54,27,0x28091,0x28227,True,Rocker ×4; HedButt ×4; UHF ×3; Hammer ×3; Heal ×3; Dowser ×1; Counter ×2
+Kalgon,1E,2,380,40,40,20,1115,42,21,10800,108,54,0x28096,0x28228,True,Death ×4; Virus ×4; Charm ×4; Drgnscl ×4; MinHand ×4
+Taurus,1F,0,380,66,80,40,1011,46,23,3600,36,18,0x2809b,0x28229,True,Stun ×3; HedButt ×3; Hammer ×4; Healx2 ×2; Flash ×3; Vaccine ×2; ♦Block ×3
+Helion,20,0,380,80,76,38,955,49,25,4320,44,22,0x280a0,0x2822a,True,Powder ×2; Copy ×3; GemWave ×2; Punch ×3; HedButt ×4; Healx2 ×2; Life ×2; HiSpeed ×2
+Makmki,21,1,110,30,20,10,1155,40,20,14400,144,72,0x280a5,0x2822b,True,Nail ×4; Poison ×1; Needle ×3; Punch ×3; Heal ×2; Catcher ×4; Flash ×1; Clutz ×2
+Pipino,22,3,270,36,54,27,1131,41,21,8280,83,42,0x280aa,0x2822c,True,Hammer ×4; Charm ×3; Hbrnate ×3; Punch ×4; Heal ×3; HiSpeed ×3
+Popoki,23,3,300,42,56,28,1107,42,21,7920,80,40,0x280af,0x2822d,True,Stun ×4; Kick ×4; Hammer ×3; ♣Killer ×2; ♥Killer ×2; MinHand ×2; Flash ×1; Plasma ×2
+Prop,24,2,220,8,28,14,1243,38,19,12960,130,65,0x280b4,0x2822e,True,Needle ×4; Hi Kick ×2; Stun ×1; Powder ×3; Poison ×4; Heal ×2; Healx2 ×1; Flash ×2; Clutz ×1
+Popper,25,2,240,53,50,25,1063,44,22,9000,90,45,0x280b9,0x2822f,True,XLaser ×2; Catcher ×4; ♠Block ×1; ♥Block ×1; ♣Block ×1; ♦Block ×1; Poison ×3; Remedy ×1; Stun ×3; Clutz ×3
+Tak,26,2,320,130,60,30,755,62,31,7200,72,36,0x280be,0x28230,True,Rocker ×3; Copy ×2; Hi Kick ×3; UHF ×2; Heal ×1; Healx2 ×2; Dowser ×2; ♦Change ×1; ♥Change ×1; ♣Change ×1; ♥Block ×1; ♣Block ×1
+Gyro,27,3,200,27,40,20,1167,40,20,10800,108,54,0x280c3,0x28231,True,Punch ×5; Spinout ×2; Kick ×2; Healx4 ×3; Charm ×2; GemWave ×6
+Pakkum,28,3,400,210,40,20,435,106,53,10800,108,54,0x280c8,0x28232,True,Vampire ×4; Hi Kick ×4; Bio ×2; MtrDrve ×1; Reflect ×2; Combo ×1; Powerfl ×2; Poop ×3; Healx2 ×1
+Niko,29,2,280,200,40,20,475,98,49,10800,108,54,0x280cd,0x28233,True,Poop ×3; Powder ×2; HedButt ×3; UHF ×3; Healx2 ×2; Dowser ×2; Counter ×3; Helmet ×2
+Elias,2A,3,110,20,28,14,1195,39,20,12960,130,65,0x280d2,0x28234,True,Kick ×4; Hi Kick ×4; Stun ×2; Punch ×4; Nail ×3; Clutz ×1; Life ×2
+Image,2B,3,220,34,48,24,1139,41,21,9360,94,47,0x280d7,0x28235,True,Kick ×2; GemWave ×2; Hi Kick ×3; HedButt ×2; Spinout ×3; Heal ×3; ♣Block ×3; ♦Block ×2
+Wave,2C,3,400,44,80,40,1099,42,21,3600,36,18,0x280dc,0x28236,True,GemWave ×4; UHF ×2; Powerfl ×3; Combat ×2; Combo ×2; Life ×1; Sword ×4; Counter ×2
+Ribbon,2D,1,200,24,44,22,1179,40,20,10080,101,51,0x280e1,0x28237,True,♠Block ×2; ♥Block ×2; ♣Block ×2; ♦Block ×2; Charm ×4; Combat ×2; Vaccine ×2; Plasma ×4
+Piyo,2E,1,380,25,52,26,1175,40,20,8640,87,44,0x280e6,0x28238,True,Powder ×4; Combat ×4; Bio ×3; Spinout ×4; Healx2 ×3; ♦Change ×2
+Ferio,2F,3,330,40,60,30,1115,42,21,7200,72,36,0x280eb,0x28239,True,Kick ×4; Catcher ×4; ♥Killer ×2; ♣Killer ×2; MinHand ×2; HiSpeed ×2; Poison ×2; Heal ×1; Healx4 ×1
+Hebo,30,1,100,8,10,5,1243,38,19,16200,162,81,0x280f0,0x2823a,True,Punch ×4; Clutz ×4; Death ×4; Catcher ×4; Copy ×4
+Gizmo,31,4,900,50,100,99,1075,43,22,0,1,1,0x280f5,0x2823b,True,XLaser ×3; Drgnscl ×5; Healx4 ×3; Plasma ×4; MtrDrve ×3; HiSpeed ×2
+Kromar,32,0,800,40,100,80,1115,42,21,0,1,1,0x280fa,0x2823c,True,Copy ×2; Healx4 ×1; Drgnscl ×1; Powerfl ×3; Plasma ×3; MtrDrve ×5; Counter ×2; MinHand ×3
+Cupee,33,1,70,5,16,8,1255,37,19,15120,152,76,0x280ff,0x2823d,True,Powder ×2; Charm ×2; Clutz ×4; Punch ×4; Needle ×4; Catcher ×4
+Kabara,34,0,130,10,32,16,1235,38,19,12240,123,62,0x28104,0x2823e,True,Vampire ×4; Hi Kick ×4; GemWave ×2; UHF ×3; Dowser ×2; Remedy ×1; Hbrnate ×2; HedButt ×2
+Akua,35,0,300,55,60,30,1055,44,22,7200,72,36,0x28109,0x2823f,True,Poop ×2; GemWave ×2; Stun ×3; UHF ×3; Hammer ×4; Heal ×2; HiSpeed ×4
+Gajul,36,2,420,74,60,30,979,48,24,7200,72,36,0x2810e,0x28240,True,UHF ×4; Healx4 ×1; Plasma ×4; Flash ×3; ♥Killer ×2; Reflect ×4; Life ×2
+Tricky,37,0,400,20,90,45,1195,39,20,1800,18,9,0x28113,0x28241,True,Spinout ×2; Hi Kick ×2; XLaser ×3; Combo ×2; Healx4 ×3; ★Change ×1; MinHand ×2; GemWave ×1; ♦Block ×1; ♠Killer ×1; ♥Block ×1; ♣Killer ×1
+Spider,38,3,200,10,40,20,1235,38,19,10800,108,54,0x28118,0x28242,True,Stun ×4; Spinout ×2; Healx4 ×2; Bio ×2; Charm ×4; Powder ×4; Remedy ×2
+Copini,39,2,250,40,60,30,1115,42,21,7200,72,36,0x2811d,0x28243,True,Spinout ×4; Catcher ×4; MtrDrve ×4; Flash ×4; Helmet ×1; HiSpeed ×1; MinHand ×2

@@ -1,0 +1,1049 @@
+<svg aria-label="Gem encounter network" height="1089pt" id="network" style="display:block;max-width:none;image-rendering:pixelated" viewBox="0.00 0.00 7644.40 1088.90" width="7644pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" id="graph0" transform="scale(1 1) rotate(0) translate(25.2 1063.7)">
+<title>network</title>
+<!-- g00&#45;&gt;g1A -->
+<g class="edge" id="route-0">
+<title>g00-&gt;g1A</title>
+<path d="M119.03,-241.34C150.03,-246.03 188.19,-251.8 220.15,-256.63" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="220.11,-258.92 226.87,-257.64 220.79,-254.42 220.11,-258.92" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="173" y="-255.5">Taurus</text>
+</g>
+<!-- g01&#45;&gt;g17 -->
+<g class="edge" id="route-1">
+<title>g01-&gt;g17</title>
+<path d="M4079.3,-462.5C4112.41,-462.5 4153.84,-462.5 4187.99,-462.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="4188.22,-464.78 4194.72,-462.5 4188.22,-460.23 4188.22,-464.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="4137" y="-465.5">Makmki</text>
+</g>
+<!-- g02&#45;&gt;g20 -->
+<g class="edge" id="route-2">
+<title>g02-&gt;g20</title>
+<path d="M1769.7,-79.33C1731.18,-85.12 1680.78,-92.69 1640.98,-98.67" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="1640.27,-96.47 1634.18,-99.69 1640.95,-100.97 1640.27,-96.47" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="1702" y="-96.5">Gajul</text>
+</g>
+<!-- g03&#45;&gt;g07 -->
+<g class="edge" id="route-3">
+<title>g03-&gt;g07</title>
+<path d="M7104.86,-775.17C7146.68,-819.58 7239.26,-917.87 7284.54,-965.94" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="7282.92,-967.54 7289.04,-970.71 7286.24,-964.42 7282.92,-967.54" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="7197" y="-889.5">Kalgon</text>
+</g>
+<!-- g04&#45;&gt;g21 -->
+<g class="edge" id="route-4">
+<title>g04-&gt;g21</title>
+<path d="M3817.17,-777.12C3857.55,-774.79 3911.22,-771.69 3952.99,-769.28" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3953.23,-771.54 3959.59,-768.9 3952.97,-767 3953.23,-771.54" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3888.5" y="-777.5">Loover</text>
+</g>
+<!-- g05&#45;&gt;g00 -->
+<g class="edge" id="route-5">
+<title>g05-&gt;g00</title>
+<path d="M7474.86,-200.34C7409.38,-192.34 7312.5,-180.5 7312.5,-180.5 285.5,-180.5 285.5,-180.5 285.5,-180.5 285.5,-180.5 191.84,-202.15 125.37,-217.51" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="124.85,-215.29 119.03,-218.97 125.87,-219.73 124.85,-215.29" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3888.5" y="-183.5">Kabcho</text>
+</g>
+<!-- g06&#45;&gt;g03 -->
+<g class="edge" id="route-6">
+<title>g06-&gt;g03</title>
+<path d="M6877.19,-752.5C6918.44,-752.5 6973.63,-752.5 7016.26,-752.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="7016.48,-754.78 7022.98,-752.5 7016.48,-750.23 7016.48,-754.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="6950" y="-755.5">Piyo</text>
+</g>
+<!-- g07&#45;&gt;g3A -->
+<g class="edge" id="route-7">
+<title>g07-&gt;g3A</title>
+<path d="M7251.75,-1002.3C7184.49,-1012.37 7083.5,-1027.5 7083.5,-1027.5 1349.5,-1027.5 1349.5,-1027.5 1349.5,-1027.5 1349.5,-1027.5 1190,-973.5 1190,-973.5 1190,-973.5 1175.09,-967.63 1156.99,-960.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="1157.63,-958.31 1150.75,-958.04 1155.96,-962.54 1157.63,-958.31" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="4254.5" y="-1030.5">Zubada</text>
+</g>
+<!-- g08&#45;&gt;g22 -->
+<g class="edge" id="route-8">
+<title>g08-&gt;g22</title>
+<path d="M3046.35,-443.88C3090.01,-456.03 3142,-470.5 3142,-470.5 3142,-470.5 3156,-474.85 3173.34,-480.24" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3172.98,-482.51 3179.86,-482.27 3174.33,-478.17 3172.98,-482.51" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3113" y="-473.5">Hebo · Day</text>
+</g>
+<!-- g08&#45;&gt;g2B -->
+<g class="edge" id="route-9">
+<title>g08-&gt;g2B</title>
+<path d="M3046.14,-424.46C3066.34,-423.41 3084,-422.5 3084,-422.5 3084,-422.5 3142,-422.5 3142,-422.5 3142,-422.5 3156,-422.65 3173.34,-422.82" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3173.34,-425.1 3179.86,-422.89 3173.39,-420.55 3173.34,-425.1" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3113" y="-425.5">Ulan · Night</text>
+</g>
+<!-- g09&#45;&gt;g0D -->
+<g class="edge" id="route-10">
+<title>g09-&gt;g0D</title>
+<path d="M5272.09,-467.5C5302.57,-467.5 5339.92,-467.5 5371.31,-467.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="5371.41,-469.78 5377.91,-467.5 5371.41,-465.23 5371.41,-469.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="5325" y="-470.5">Guran</text>
+</g>
+<!-- g0A&#45;&gt;g34 -->
+<g class="edge" id="route-11">
+<title>g0A-&gt;g34</title>
+<path d="M6431.25,-574.5C6462.77,-574.5 6501.7,-574.5 6534.17,-574.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="6534.49,-576.78 6540.99,-574.5 6534.49,-572.23 6534.49,-576.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="6486" y="-577.5">Ribbon</text>
+</g>
+<!-- g0B&#45;&gt;g36 -->
+<g class="edge" id="route-12">
+<title>g0B-&gt;g36</title>
+<path d="M2111.27,-331.62C2137.77,-336.19 2169.14,-341.59 2196.35,-346.28" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="2196.01,-348.53 2202.81,-347.39 2196.79,-344.04 2196.01,-348.53" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="2157" y="-344.5">Pot</text>
+</g>
+<!-- g0C&#45;&gt;g12 -->
+<g class="edge" id="route-13">
+<title>g0C-&gt;g12</title>
+<path d="M3697.69,-879.28C3586.17,-884.56 3355,-895.5 3355,-895.5 1828.5,-895.5 1828.5,-895.5 1828.5,-895.5 1828.5,-895.5 1715.82,-892.83 1640.86,-891.05" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="1640.73,-888.77 1634.18,-890.89 1640.62,-893.32 1640.73,-888.77" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="2645.5" y="-898.5">Tongo</text>
+</g>
+<!-- g0D&#45;&gt;g2F -->
+<g class="edge" id="route-14">
+<title>g0D-&gt;g2F</title>
+<path d="M5497.25,-467.5C5528.77,-467.5 5567.7,-467.5 5600.17,-467.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="5600.49,-469.78 5606.99,-467.5 5600.49,-465.23 5600.49,-469.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="5552" y="-470.5">Tak</text>
+</g>
+<!-- g0E&#45;&gt;g0A -->
+<g class="edge" id="route-15">
+<title>g0E-&gt;g0A</title>
+<path d="M6205.03,-542.01C6238.54,-545.16 6274,-548.5 6274,-548.5 6274,-548.5 6288,-552.27 6305.34,-556.94" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="6304.99,-559.21 6311.86,-558.7 6306.18,-554.81 6304.99,-559.21" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="6258.5" y="-551.5">Patran</text>
+</g>
+<!-- g0F&#45;&gt;g0A -->
+<g class="edge" id="route-16">
+<title>g0F-&gt;g0A</title>
+<path d="M6205.06,-603.3C6235.8,-597.95 6273.55,-591.38 6305.23,-585.86" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="6305.88,-588.06 6311.89,-584.7 6305.1,-583.58 6305.88,-588.06" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="6258.5" y="-598.5">Patran</text>
+</g>
+<!-- g10&#45;&gt;g09 -->
+<g class="edge" id="route-17">
+<title>g10-&gt;g09</title>
+<path d="M5052.21,-467.5C5081.17,-467.5 5116.19,-467.5 5146.02,-467.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="5146.19,-469.78 5152.69,-467.5 5146.19,-465.23 5146.19,-469.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="5102.5" y="-470.5">Mule</text>
+</g>
+<!-- g11&#45;&gt;g3A -->
+<g class="edge" id="route-18">
+<title>g11-&gt;g3A</title>
+<path d="M806.91,-701.08C864.33,-748.38 997.02,-857.67 1058.78,-908.54" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="1057.35,-910.32 1063.81,-912.69 1060.24,-906.8 1057.35,-910.32" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="935.5" y="-854.5">Zubada</text>
+</g>
+<!-- g12&#45;&gt;g1B -->
+<g class="edge" id="route-19">
+<title>g12-&gt;g1B</title>
+<path d="M1585.57,-866.88C1625.32,-777.64 1771.26,-450 1815.62,-350.41" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="1817.83,-351.04 1818.4,-344.18 1813.67,-349.19 1817.83,-351.04" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="1702" y="-658.5">Cupee</text>
+</g>
+<!-- g13&#45;&gt;g14 -->
+<g class="edge" id="route-20">
+<title>g13-&gt;g14</title>
+<path d="M4314.12,-750.71C4344.34,-743.09 4381.29,-733.77 4412.39,-725.92" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="4413.19,-728.07 4418.94,-724.27 4412.08,-723.66 4413.19,-728.07" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="4366.5" y="-743.5">Prop</text>
+</g>
+<!-- g14&#45;&gt;g11 -->
+<g class="edge" id="route-21">
+<title>g14-&gt;g11</title>
+<path d="M4418.88,-701.31C4353.11,-692.13 4255.5,-678.5 4255.5,-678.5 1091.5,-678.5 1091.5,-678.5 1091.5,-678.5 1091.5,-678.5 936.42,-678.5 844.93,-678.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="844.68,-676.23 838.18,-678.5 844.68,-680.78 844.68,-676.23" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="2645.5" y="-681.5">Mocco</text>
+</g>
+<!-- g15&#45;&gt;g0B -->
+<g class="edge" id="route-22">
+<title>g15-&gt;g0B</title>
+<path d="M4932.82,-390.5C4858.08,-390.5 4738.5,-390.5 4738.5,-390.5 3887.5,-390.5 3887.5,-390.5 3887.5,-390.5 3887.5,-390.5 3114,-285.5 3114,-285.5 2261.5,-285.5 2261.5,-285.5 2261.5,-285.5 2261.5,-285.5 2179.2,-299.68 2117.89,-310.24" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="2117.29,-308.03 2111.27,-311.38 2118.07,-312.51 2117.29,-308.03" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3468.5" y="-345.5">Giran</text>
+</g>
+<!-- g16&#45;&gt;g21 -->
+<g class="edge" id="route-23">
+<title>g16-&gt;g21</title>
+<path d="M3795.48,-629.11C3843.13,-658.25 3925.8,-708.81 3976,-739.51" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3974.92,-741.52 3981.65,-742.97 3977.29,-737.63 3974.92,-741.52" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3888.5" y="-707.5">Loover · Day</text>
+</g>
+<!-- g16&#45;&gt;g2E -->
+<g class="edge" id="route-24">
+<title>g16-&gt;g2E</title>
+<path d="M3771.92,-583.84C3798.43,-539.05 3855,-443.5 3855,-443.5 3855,-443.5 3935.45,-381.99 3983.49,-345.27" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3985.11,-346.89 3988.89,-341.14 3982.35,-343.28 3985.11,-346.89" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3888.5" y="-446.5">Buster · Night</text>
+</g>
+<!-- g17&#45;&gt;g1E -->
+<g class="edge" id="route-25">
+<title>g17-&gt;g1E</title>
+<path d="M4314.12,-462.5C4344.34,-462.5 4381.29,-462.5 4412.39,-462.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="4412.44,-464.78 4418.94,-462.5 4412.44,-460.23 4412.44,-464.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="4366.5" y="-465.5">Pocky</text>
+</g>
+<!-- g18&#45;&gt;g10 -->
+<g class="edge" id="route-26">
+<title>g18-&gt;g10</title>
+<path d="M4797.18,-463.66C4835.68,-464.42 4886.08,-465.42 4925.9,-466.2" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="4926.16,-468.48 4932.7,-466.34 4926.25,-463.93 4926.16,-468.48" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="4865" y="-467.5">Libby</text>
+</g>
+<!-- g18&#45;&gt;g15 -->
+<g class="edge" id="route-27">
+<title>g18-&gt;g15</title>
+<path d="M4797.18,-445.8C4835.84,-434.8 4886.49,-420.38 4926.39,-409.03" fill="none" stroke="#176b83" stroke-dasharray="5,2" stroke-width="2.4"/>
+<polygon fill="#176b83" points="4927.07,-411.2 4932.7,-407.23 4925.83,-406.82 4927.07,-411.2" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="4865" y="-435.5">Libby · 10%</text>
+</g>
+<!-- g19&#45;&gt;g04 -->
+<g class="edge" id="route-28">
+<title>g19-&gt;g04</title>
+<path d="M3506.73,-629.07C3559.95,-661.34 3657.56,-720.52 3713.71,-754.56" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3712.6,-756.55 3719.34,-757.97 3714.96,-752.66 3712.6,-756.55" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3613" y="-721.5">Marion · Day</text>
+</g>
+<!-- g19&#45;&gt;g0C -->
+<g class="edge" id="route-29">
+<title>g19-&gt;g0C</title>
+<path d="M3481.33,-629.31C3507.1,-678.97 3566,-792.5 3566,-792.5 3566,-792.5 3660,-827.5 3660,-827.5 3660,-827.5 3682.64,-838.99 3705.98,-850.85" fill="none" stroke="#176b83" stroke-dasharray="5,2" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3705.1,-852.95 3711.92,-853.86 3707.16,-848.89 3705.1,-852.95" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3613" y="-830.5">Marion · Day · 10%</text>
+</g>
+<!-- g19&#45;&gt;g32 -->
+<g class="edge" id="route-30">
+<title>g19-&gt;g32</title>
+<path d="M3514.66,-583.84C3566.49,-557.84 3651.3,-515.28 3705.48,-488.1" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3706.81,-489.97 3711.6,-485.03 3704.77,-485.91 3706.81,-489.97" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3613" y="-558.5">Helion · Night</text>
+</g>
+<!-- g1A&#45;&gt;g30 -->
+<g class="edge" id="route-31">
+<title>g1A-&gt;g30</title>
+<path d="M317.09,-289.26C331.6,-300.43 346,-311.5 346,-311.5 346,-311.5 444.55,-423.71 491.36,-477.01" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="489.73,-478.6 495.72,-481.98 493.14,-475.6 489.73,-478.6" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="401.5" y="-393.5">Kabara</text>
+</g>
+<!-- g1B&#45;&gt;g0B -->
+<g class="edge" id="route-32">
+<title>g1B-&gt;g0B</title>
+<path d="M1889.17,-321.5C1918.75,-321.5 1954.72,-321.5 1985.18,-321.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="1985.5,-323.78 1992,-321.5 1985.5,-319.23 1985.5,-323.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="1940.5" y="-324.5">Giran</text>
+</g>
+<!-- g1C&#45;&gt;g38 -->
+<g class="edge" id="route-33">
+<title>g1C-&gt;g38</title>
+<path d="M2795.11,-451.04C2835.3,-483.86 2909.77,-544.67 2952.7,-579.72" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="2951.3,-581.51 2957.77,-583.86 2954.17,-577.99 2951.3,-581.51" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="2876.5" y="-525.5">Akua</text>
+</g>
+<!-- g1D&#45;&gt;g19 -->
+<g class="edge" id="route-34">
+<title>g1D-&gt;g19</title>
+<path d="M3299.25,-606.5C3330.77,-606.5 3369.7,-606.5 3402.17,-606.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3402.49,-608.78 3408.99,-606.5 3402.49,-604.23 3402.49,-608.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3354" y="-609.5">Popoki</text>
+</g>
+<!-- g1E&#45;&gt;g18 -->
+<g class="edge" id="route-35">
+<title>g1E-&gt;g18</title>
+<path d="M4538.14,-462.5C4577.71,-462.5 4629.99,-462.5 4670.94,-462.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="4671.17,-464.78 4677.67,-462.5 4671.17,-460.23 4671.17,-464.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="4608" y="-465.5">Elias</text>
+</g>
+<!-- g1F&#45;&gt;g2E -->
+<g class="edge" id="route-36">
+<title>g1F-&gt;g2E</title>
+<path d="M3817.14,-312.42C3837.34,-310.33 3855,-308.5 3855,-308.5 3855,-308.5 3922,-308.5 3922,-308.5 3922,-308.5 3936,-309.95 3953.34,-311.75" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3953.16,-314.02 3959.86,-312.42 3953.63,-309.49 3953.16,-314.02" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3888.5" y="-311.5">Buster</text>
+</g>
+<!-- g20&#45;&gt;g02 -->
+<g class="edge" id="route-38">
+<title>g20-&gt;g02</title>
+<path d="M1631.35,-85.93C1652.7,-77.3 1672,-69.5 1672,-69.5 1672,-69.5 1732,-69.5 1732,-69.5 1732,-69.5 1746,-69.65 1763.34,-69.82" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="1763.34,-72.1 1769.86,-69.89 1763.39,-67.55 1763.34,-72.1" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="1702" y="-72.5">Ferio · Night</text>
+</g>
+<!-- g20&#45;&gt;g1B -->
+<g class="edge" id="route-37">
+<title>g20-&gt;g1B</title>
+<path d="M1602.58,-131.29C1649.65,-170.93 1746.36,-252.35 1796.61,-294.65" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="1795.18,-296.42 1801.62,-298.87 1798.11,-292.94 1795.18,-296.42" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="1702" y="-237.5">Cupee · Day</text>
+</g>
+<!-- g21&#45;&gt;g13 -->
+<g class="edge" id="route-39">
+<title>g21-&gt;g13</title>
+<path d="M4079.3,-765.5C4112.41,-765.5 4153.84,-765.5 4187.99,-765.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="4188.22,-767.78 4194.72,-765.5 4188.22,-763.23 4188.22,-767.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="4137" y="-768.5">Ace</text>
+</g>
+<!-- g22&#45;&gt;g22 -->
+<g class="edge" id="route-40">
+<title>g22-&gt;g22</title>
+<path d="M3220.32,-523.18C3214.29,-539.17 3220.69,-555 3239.5,-555 3255.82,-555 3262.79,-543.09 3260.43,-529.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3262.6,-528.84 3258.68,-523.18 3258.22,-530.05 3262.6,-528.84" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3239.5" y="-558">Hebo</text>
+</g>
+<!-- g23&#45;&gt;g2A -->
+<g class="edge" id="route-41">
+<title>g23-&gt;g2A</title>
+<path d="M5726.06,-613.5C5756.8,-613.5 5794.55,-613.5 5826.23,-613.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="5826.39,-615.78 5832.89,-613.5 5826.39,-611.23 5826.39,-615.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="5779.5" y="-616.5">Hot</text>
+</g>
+<!-- g24&#45;&gt;g04 -->
+<g class="edge" id="route-42">
+<title>g24-&gt;g04</title>
+<path d="M3528.14,-788.52C3548.34,-783.71 3566,-779.5 3566,-779.5 3566,-779.5 3660,-779.5 3660,-779.5 3660,-779.5 3674,-779.65 3691.34,-779.82" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3691.34,-782.1 3697.86,-779.89 3691.39,-777.55 3691.34,-782.1" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3613" y="-782.5">Marion</text>
+</g>
+<!-- g24&#45;&gt;g0C -->
+<g class="edge" id="route-43">
+<title>g24-&gt;g0C</title>
+<path d="M3526.75,-825.04C3547.53,-833.23 3566,-840.5 3566,-840.5 3566,-840.5 3636.01,-853.73 3691.14,-864.15" fill="none" stroke="#176b83" stroke-dasharray="5,2" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3690.98,-866.43 3697.79,-865.41 3691.82,-861.96 3690.98,-866.43" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3613" y="-859.5">Marion · 10%</text>
+</g>
+<!-- g25&#45;&gt;g27 -->
+<g class="edge" id="route-44">
+<title>g25-&gt;g27</title>
+<path d="M119.03,-329.04C150.03,-333.04 188.19,-337.96 220.15,-342.08" fill="none" stroke="#955b23" stroke-width="2.4"/>
+<polygon fill="#955b23" points="220.14,-344.37 226.87,-342.94 220.72,-339.86 220.14,-344.37" stroke="#955b23" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="173" y="-341.5">Isarmi</text>
+</g>
+<!-- g26&#45;&gt;g12 -->
+<g class="edge" id="route-45">
+<title>g26-&gt;g12</title>
+<path d="M1410.12,-889.5C1440.34,-889.5 1477.29,-889.5 1508.39,-889.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="1508.44,-891.78 1514.94,-889.5 1508.44,-887.23 1508.44,-891.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="1462.5" y="-892.5">Tongo</text>
+</g>
+<!-- g27&#45;&gt;g25 -->
+<g class="edge" id="route-46">
+<title>g27-&gt;g25</title>
+<path d="M226.86,-329.23C206.66,-321.9 189,-315.5 189,-315.5 189,-315.5 157,-315.5 157,-315.5 157,-315.5 143,-316.37 125.66,-317.45" fill="none" stroke="#955b23" stroke-width="2.4"/>
+<polygon fill="#955b23" points="125.48,-315.18 119.14,-317.85 125.77,-319.72 125.48,-315.18" stroke="#955b23" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="173" y="-318.5">Isarko</text>
+</g>
+<!-- g28&#45;&gt;g0E -->
+<g class="edge" id="route-47">
+<title>g28-&gt;g0E</title>
+<path d="M5952.03,-536.5C5990.1,-536.5 6039.8,-536.5 6079.15,-536.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="6079.38,-538.78 6085.88,-536.5 6079.38,-534.23 6079.38,-538.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="6019" y="-539.5">Icarus · Day</text>
+</g>
+<!-- g28&#45;&gt;g1D -->
+<g class="edge" id="route-48">
+<title>g28-&gt;g1D</title>
+<path d="M5832.94,-537.28C5766.57,-538.17 5667.5,-539.5 5667.5,-539.5 5101.5,-539.5 5101.5,-539.5 5101.5,-539.5 5101.5,-539.5 3889.5,-534.5 3889.5,-534.5 3467.5,-534.5 3467.5,-534.5 3467.5,-534.5 3467.5,-534.5 3372.73,-564.56 3305.65,-585.83" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3304.76,-583.73 3299.25,-587.86 3306.14,-588.07 3304.76,-583.73" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="4608" y="-540.5">Tricky · Night</text>
+</g>
+<!-- g29&#45;&gt;g06 -->
+<g class="edge" id="route-49">
+<title>g29-&gt;g06</title>
+<path d="M6660.25,-752.5C6688.33,-752.5 6722.05,-752.5 6750.97,-752.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="6751.32,-754.78 6757.82,-752.5 6751.32,-750.23 6751.32,-754.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="6709" y="-755.5">Niko</text>
+</g>
+<!-- g2A&#45;&gt;g0F -->
+<g class="edge" id="route-50">
+<title>g2A-&gt;g0F</title>
+<path d="M5952.03,-613.5C5990.1,-613.5 6039.8,-613.5 6079.15,-613.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="6079.38,-615.78 6085.88,-613.5 6079.38,-611.23 6079.38,-615.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="6019" y="-616.5">Bas</text>
+</g>
+<!-- g2B&#45;&gt;g2C -->
+<g class="edge" id="route-51">
+<title>g2B-&gt;g2C</title>
+<path d="M3299.25,-425.05C3330.77,-425.89 3369.7,-426.91 3402.17,-427.77" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3402.44,-430.06 3408.99,-427.95 3402.56,-425.51 3402.44,-430.06" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3354" y="-429.5">Wave</text>
+</g>
+<!-- g2C&#45;&gt;g32 -->
+<g class="edge" id="route-52">
+<title>g2C-&gt;g32</title>
+<path d="M3528.21,-433.81C3584.18,-437.93 3660,-443.5 3660,-443.5 3660,-443.5 3674,-446.26 3691.34,-449.67" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3691.05,-451.93 3697.86,-450.95 3691.92,-447.47 3691.05,-451.93" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3613" y="-446.5">Helion</text>
+</g>
+<!-- g2D&#45;&gt;g38 -->
+<g class="edge" id="route-53">
+<title>g2D-&gt;g38</title>
+<path d="M2826.21,-606.5C2855.17,-606.5 2890.19,-606.5 2920.02,-606.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="2920.19,-608.78 2926.69,-606.5 2920.19,-604.23 2920.19,-608.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="2876.5" y="-609.5">Akua</text>
+</g>
+<!-- g2E&#45;&gt;g35 -->
+<g class="edge" id="route-54">
+<title>g2E-&gt;g35</title>
+<path d="M4079.3,-318.5C4148.32,-318.5 4253.5,-318.5 4253.5,-318.5 4253.5,-318.5 4253.5,-318.5 6818.5,-318.5 6818.5,-318.5 6937.97,-318.5 7015.87,-318.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="7016.31,-320.78 7022.81,-318.5 7016.3,-316.23 7016.31,-320.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="5552" y="-321.5">Popper</text>
+</g>
+<!-- g2F&#45;&gt;g28 -->
+<g class="edge" id="route-55">
+<title>g2F-&gt;g28</title>
+<path d="M5726.03,-484.02C5759.54,-493.49 5795,-503.5 5795,-503.5 5795,-503.5 5809,-508.29 5826.34,-514.22" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="5825.98,-516.5 5832.86,-516.45 5827.45,-512.19 5825.98,-516.5" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="5779.5" y="-506.5">Pipino</text>
+</g>
+<!-- g30&#45;&gt;g11 -->
+<g class="edge" id="route-57">
+<title>g30-&gt;g11</title>
+<path d="M551.22,-527.07C599.35,-559.27 687.52,-618.28 738.42,-652.35" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="737.17,-654.25 743.84,-655.97 739.7,-650.47 737.17,-654.25" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="647.5" y="-614.5">Mocco · Night</text>
+</g>
+<!-- g30&#45;&gt;g39 -->
+<g class="edge" id="route-56">
+<title>g30-&gt;g39</title>
+<path d="M576.36,-504.5C653.66,-504.5 788.96,-504.5 869.3,-504.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="869.44,-506.78 875.94,-504.5 869.44,-502.23 869.44,-506.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="647.5" y="-507.5">Macron · Day</text>
+</g>
+<!-- g31&#45;&gt;g1C -->
+<g class="edge" id="route-58">
+<title>g31-&gt;g1C</title>
+<path d="M2584.21,-425.48C2619.35,-426.06 2664.08,-426.81 2700.32,-427.41" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="2700.44,-429.69 2706.98,-427.52 2700.52,-425.14 2700.44,-429.69" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="2645.5" y="-429.5">Rob</text>
+</g>
+<!-- g32&#45;&gt;g01 -->
+<g class="edge" id="route-59">
+<title>g32-&gt;g01</title>
+<path d="M3817.17,-462.5C3857.55,-462.5 3911.22,-462.5 3952.99,-462.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3953.09,-464.78 3959.59,-462.5 3953.09,-460.23 3953.09,-464.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3888.5" y="-465.5">Nube</text>
+</g>
+<!-- g33&#45;&gt;g03 -->
+<g class="edge" id="route-60">
+<title>g33-&gt;g03</title>
+<path d="M6851.81,-597.04C6900.49,-629.99 6990.87,-691.16 7042.56,-726.14" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="7041.39,-728.1 7048.05,-729.86 7043.94,-724.33 7041.39,-728.1" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="6950" y="-687.5">Piyo · Day</text>
+</g>
+<!-- g33&#45;&gt;g35 -->
+<g class="edge" id="route-61">
+<title>g33-&gt;g35</title>
+<path d="M6841.84,-551.78C6890.19,-504.72 7001.13,-396.73 7053.35,-345.9" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="7055.14,-347.33 7058.21,-341.17 7051.97,-344.07 7055.14,-347.33" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="6950" y="-479.5">Popper · Night</text>
+</g>
+<!-- g34&#45;&gt;g33 -->
+<g class="edge" id="route-62">
+<title>g34-&gt;g33</title>
+<path d="M6660.25,-574.5C6688.33,-574.5 6722.05,-574.5 6750.97,-574.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="6751.32,-576.78 6757.82,-574.5 6751.32,-572.23 6751.32,-576.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="6709" y="-577.5">Hat</text>
+</g>
+<!-- g35&#45;&gt;g3B -->
+<g class="edge" id="route-63">
+<title>g35-&gt;g3B</title>
+<path d="M7142.25,-301.42C7173.9,-292.22 7213.02,-280.84 7245.57,-271.38" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="7246.39,-273.51 7251.99,-269.51 7245.12,-269.14 7246.39,-273.51" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="7197" y="-292.5">Image</text>
+</g>
+<!-- g36&#45;&gt;g31 -->
+<g class="edge" id="route-65">
+<title>g36-&gt;g31</title>
+<path d="M2322.17,-372.62C2362.63,-383.05 2416.44,-396.91 2458.25,-407.69" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="2457.73,-409.9 2464.59,-409.32 2458.86,-405.49 2457.73,-409.9" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="2393.5" y="-401.5">Spider · Night</text>
+</g>
+<!-- g36&#45;&gt;g3B -->
+<g class="edge" id="route-64">
+<title>g36-&gt;g3B</title>
+<path d="M2322.17,-356.15C2398.86,-354.38 2523.5,-351.5 2523.5,-351.5 2523.5,-351.5 2523.5,-351.5 3114,-351.5 3114,-351.5 3528,-329.5 3528,-329.5 3528,-329.5 3698,-279.5 3698,-279.5 3698,-279.5 3887.5,-246.5 3887.5,-246.5 3887.5,-246.5 3887.5,-246.5 7083.5,-246.5 7083.5,-246.5 7177.89,-248.99 7244.94,-250.77" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="7245.19,-253.05 7251.75,-250.95 7245.31,-248.5 7245.19,-253.05" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="4865" y="-249.5">Image · Day</text>
+</g>
+<!-- g37&#45;&gt;g02 -->
+<g class="edge" id="route-66">
+<title>g37-&gt;g02</title>
+<path d="M1634.22,-33.01C1678.63,-40.95 1732,-50.5 1732,-50.5 1732,-50.5 1746,-53.4 1763.34,-57" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="1763.04,-59.26 1769.86,-58.35 1763.96,-54.8 1763.04,-59.26" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="1702" y="-53.5">Ferio</text>
+</g>
+<!-- g38&#45;&gt;g1D -->
+<g class="edge" id="route-67">
+<title>g38-&gt;g1D</title>
+<path d="M3046.03,-606.5C3084.1,-606.5 3133.8,-606.5 3173.15,-606.5" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3173.38,-608.78 3179.88,-606.5 3173.38,-604.23 3173.38,-608.78" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="3113" y="-609.5">Tricky</text>
+</g>
+<!-- g39&#45;&gt;g1D -->
+<g class="edge" id="route-68">
+<title>g39-&gt;g1D</title>
+<path d="M995,-504.5C1078.14,-504.5 1220.5,-504.5 1220.5,-504.5 1220.5,-504.5 1220.5,-504.5 2987.5,-504.5 2987.5,-504.5 3102.63,-551.28 3176.94,-581.48" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="3176.23,-583.65 3183.11,-583.99 3177.94,-579.43 3176.23,-583.65" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="2051.5" y="-507.5">Tricky</text>
+</g>
+<!-- g3A&#45;&gt;g13 -->
+<g class="edge" id="route-69">
+<title>g3A-&gt;g13</title>
+<path d="M1152.23,-941.46C1227.81,-949.14 1349.5,-961.5 1349.5,-961.5 1349.5,-961.5 1349.5,-961.5 4020.5,-961.5 4020.5,-961.5 4157.07,-846.62 4221.09,-792.76" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="4222.81,-794.29 4226.32,-788.37 4219.88,-790.81 4222.81,-794.29" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="2645.5" y="-964.5">Ace · Day</text>
+</g>
+<!-- g3A&#45;&gt;g26 -->
+<g class="edge" id="route-70">
+<title>g3A-&gt;g26</title>
+<path d="M1152.23,-924.95C1191.61,-917.87 1243.49,-908.55 1284.17,-901.24" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="1284.6,-903.47 1290.6,-900.08 1283.8,-898.99 1284.6,-903.47" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="1221.5" y="-920.5">Isarie · Night</text>
+</g>
+<!-- g3B&#45;&gt;g05 -->
+<g class="edge" id="route-71">
+<title>g3B-&gt;g05</title>
+<path d="M7371.14,-240.56C7401.11,-234.46 7437.65,-227.02 7468.48,-220.74" fill="none" stroke="#176b83" stroke-width="2.4"/>
+<polygon fill="#176b83" points="7469.05,-222.94 7474.97,-219.42 7468.14,-218.49 7469.05,-222.94" stroke="#176b83" stroke-width="2.4"/>
+<text fill="#37464d" font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="7423" y="-236.5">Harry</text>
+</g>
+<!-- g00 -->
+<g class="node" id="station-00">
+<title>g00</title>
+<g id="a_station-00"><a aria-label="Rocker — open gem reference" href="gems.html#g00" xlink:href="gems.html#g00" xlink:title="Rocker">
+<path d="M107,-255C107,-255 12,-255 12,-255 6,-255 0,-249 0,-243 0,-243 0,-222 0,-222 0,-216 6,-210 12,-210 12,-210 107,-210 107,-210 113,-210 119,-216 119,-222 119,-222 119,-243 119,-243 119,-249 113,-255 107,-255" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/00.png" style="image-rendering:pixelated" width="32" x="6.5" y="-249.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="72.5" y="-229.4">Rocker</text>
+</a>
+</g>
+</g>
+<!-- g01 -->
+<g class="node" id="station-01">
+<title>g01</title>
+<g id="a_station-01"><a aria-label="Poop — open gem reference" href="gems.html#g01" xlink:href="gems.html#g01" xlink:title="Poop">
+<path d="M4067,-485C4067,-485 3972,-485 3972,-485 3966,-485 3960,-479 3960,-473 3960,-473 3960,-452 3960,-452 3960,-446 3966,-440 3972,-440 3972,-440 4067,-440 4067,-440 4073,-440 4079,-446 4079,-452 4079,-452 4079,-473 4079,-473 4079,-479 4073,-485 4067,-485" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/01.png" style="image-rendering:pixelated" width="32" x="3966.5" y="-479.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="4032.5" y="-459.4">Poop</text>
+</a>
+</g>
+</g>
+<!-- g02 -->
+<g class="node" id="station-02">
+<title>g02</title>
+<g id="a_station-02"><a aria-label="XLaser — open gem reference" href="gems.html#g02" xlink:href="gems.html#g02" xlink:title="XLaser">
+<path d="M1877,-93C1877,-93 1782,-93 1782,-93 1776,-93 1770,-87 1770,-81 1770,-81 1770,-60 1770,-60 1770,-54 1776,-48 1782,-48 1782,-48 1877,-48 1877,-48 1883,-48 1889,-54 1889,-60 1889,-60 1889,-81 1889,-81 1889,-87 1883,-93 1877,-93" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/02.png" style="image-rendering:pixelated" width="32" x="1776.5" y="-87.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="1842.5" y="-67.4">XLaser</text>
+</a>
+</g>
+</g>
+<!-- g03 -->
+<g class="node" id="station-03">
+<title>g03</title>
+<g id="a_station-03"><a aria-label="Powder — open gem reference" href="gems.html#g03" xlink:href="gems.html#g03" xlink:title="Powder">
+<path d="M7130,-775C7130,-775 7035,-775 7035,-775 7029,-775 7023,-769 7023,-763 7023,-763 7023,-742 7023,-742 7023,-736 7029,-730 7035,-730 7035,-730 7130,-730 7130,-730 7136,-730 7142,-736 7142,-742 7142,-742 7142,-763 7142,-763 7142,-769 7136,-775 7130,-775" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/03.png" style="image-rendering:pixelated" width="32" x="7029.5" y="-769.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="7095.5" y="-749.4">Powder</text>
+</a>
+</g>
+</g>
+<!-- g04 -->
+<g class="node" id="station-04">
+<title>g04</title>
+<g id="a_station-04"><a aria-label="Kick — open gem reference" href="gems.html#g04" xlink:href="gems.html#g04" xlink:title="Kick">
+<path d="M3805,-803C3805,-803 3710,-803 3710,-803 3704,-803 3698,-797 3698,-791 3698,-791 3698,-770 3698,-770 3698,-764 3704,-758 3710,-758 3710,-758 3805,-758 3805,-758 3811,-758 3817,-764 3817,-770 3817,-770 3817,-791 3817,-791 3817,-797 3811,-803 3805,-803" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/04.png" style="image-rendering:pixelated" width="32" x="3704.5" y="-797.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="3770.5" y="-777.4">Kick</text>
+</a>
+</g>
+</g>
+<!-- g05 -->
+<g class="node" id="station-05">
+<title>g05</title>
+<g id="a_station-05"><a aria-label="Vampire — open gem reference" href="gems.html#g05" xlink:href="gems.html#g05" xlink:title="Vampire">
+<path d="M7582,-230C7582,-230 7487,-230 7487,-230 7481,-230 7475,-224 7475,-218 7475,-218 7475,-197 7475,-197 7475,-191 7481,-185 7487,-185 7487,-185 7582,-185 7582,-185 7588,-185 7594,-191 7594,-197 7594,-197 7594,-218 7594,-218 7594,-224 7588,-230 7582,-230" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/05.png" style="image-rendering:pixelated" width="32" x="7481.5" y="-224.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="7547.5" y="-204.4">Vampire</text>
+</a>
+</g>
+</g>
+<!-- g06 -->
+<g class="node" id="station-06">
+<title>g06</title>
+<g id="a_station-06"><a aria-label="Copy — open gem reference" href="gems.html#g06" xlink:href="gems.html#g06" xlink:title="Copy">
+<path d="M6865,-775C6865,-775 6770,-775 6770,-775 6764,-775 6758,-769 6758,-763 6758,-763 6758,-742 6758,-742 6758,-736 6764,-730 6770,-730 6770,-730 6865,-730 6865,-730 6871,-730 6877,-736 6877,-742 6877,-742 6877,-763 6877,-763 6877,-769 6871,-775 6865,-775" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/06.png" style="image-rendering:pixelated" width="32" x="6764.5" y="-769.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="6830.5" y="-749.4">Copy</text>
+</a>
+</g>
+</g>
+<!-- g07 -->
+<g class="node" id="station-07">
+<title>g07</title>
+<g id="a_station-07"><a aria-label="Combat — open gem reference" href="gems.html#g07" xlink:href="gems.html#g07" xlink:title="Combat">
+<path d="M7359,-1016C7359,-1016 7264,-1016 7264,-1016 7258,-1016 7252,-1010 7252,-1004 7252,-1004 7252,-983 7252,-983 7252,-977 7258,-971 7264,-971 7264,-971 7359,-971 7359,-971 7365,-971 7371,-977 7371,-983 7371,-983 7371,-1004 7371,-1004 7371,-1010 7365,-1016 7359,-1016" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/07.png" style="image-rendering:pixelated" width="32" x="7258.5" y="-1010.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="7324.5" y="-990.4">Combat</text>
+</a>
+</g>
+</g>
+<!-- g08 -->
+<g class="node" id="station-08">
+<title>g08</title>
+<g id="a_station-08"><a aria-label="Combo — open gem reference" href="gems.html#g08" xlink:href="gems.html#g08" xlink:title="Combo">
+<path d="M3034,-450C3034,-450 2939,-450 2939,-450 2933,-450 2927,-444 2927,-438 2927,-438 2927,-417 2927,-417 2927,-411 2933,-405 2939,-405 2939,-405 3034,-405 3034,-405 3040,-405 3046,-411 3046,-417 3046,-417 3046,-438 3046,-438 3046,-444 3040,-450 3034,-450" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/08.png" style="image-rendering:pixelated" width="32" x="2933.5" y="-444.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="2999.5" y="-424.4">Combo</text>
+</a>
+</g>
+</g>
+<!-- g09 -->
+<g class="node" id="station-09">
+<title>g09</title>
+<g id="a_station-09"><a aria-label="GemWave — open gem reference" href="gems.html#g09" xlink:href="gems.html#g09" xlink:title="GemWave">
+<path d="M5260,-490C5260,-490 5165,-490 5165,-490 5159,-490 5153,-484 5153,-478 5153,-478 5153,-457 5153,-457 5153,-451 5159,-445 5165,-445 5165,-445 5260,-445 5260,-445 5266,-445 5272,-451 5272,-457 5272,-457 5272,-478 5272,-478 5272,-484 5266,-490 5260,-490" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/09.png" style="image-rendering:pixelated" width="32" x="5159.5" y="-484.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="5225.5" y="-464.4">GemWave</text>
+</a>
+</g>
+</g>
+<!-- g0A -->
+<g class="node" id="station-0A">
+<title>g0A</title>
+<g id="a_station-0A"><a aria-label="Virus — open gem reference" href="gems.html#g0A" xlink:href="gems.html#g0A" xlink:title="Virus">
+<path d="M6419,-597C6419,-597 6324,-597 6324,-597 6318,-597 6312,-591 6312,-585 6312,-585 6312,-564 6312,-564 6312,-558 6318,-552 6324,-552 6324,-552 6419,-552 6419,-552 6425,-552 6431,-558 6431,-564 6431,-564 6431,-585 6431,-585 6431,-591 6425,-597 6419,-597" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/0A.png" style="image-rendering:pixelated" width="32" x="6318.5" y="-591.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="6384.5" y="-571.4">Virus</text>
+</a>
+</g>
+</g>
+<!-- g0B -->
+<g class="node" id="station-0B">
+<title>g0B</title>
+<g id="a_station-0B"><a aria-label="Hi Kick — open gem reference" href="gems.html#g0B" xlink:href="gems.html#g0B" xlink:title="Hi Kick">
+<path d="M2099,-344C2099,-344 2004,-344 2004,-344 1998,-344 1992,-338 1992,-332 1992,-332 1992,-311 1992,-311 1992,-305 1998,-299 2004,-299 2004,-299 2099,-299 2099,-299 2105,-299 2111,-305 2111,-311 2111,-311 2111,-332 2111,-332 2111,-338 2105,-344 2099,-344" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/0B.png" style="image-rendering:pixelated" width="32" x="1998.5" y="-338.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="2064.5" y="-318.4">Hi Kick</text>
+</a>
+</g>
+</g>
+<!-- g0C -->
+<g class="node" id="station-0C">
+<title>g0C</title>
+<g id="a_station-0C"><a aria-label="Stun — open gem reference" href="gems.html#g0C" xlink:href="gems.html#g0C" xlink:title="Stun">
+<path d="M3805,-899C3805,-899 3710,-899 3710,-899 3704,-899 3698,-893 3698,-887 3698,-887 3698,-866 3698,-866 3698,-860 3704,-854 3710,-854 3710,-854 3805,-854 3805,-854 3811,-854 3817,-860 3817,-866 3817,-866 3817,-887 3817,-887 3817,-893 3811,-899 3805,-899" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/0C.png" style="image-rendering:pixelated" width="32" x="3704.5" y="-893.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="3770.5" y="-873.4">Stun</text>
+</a>
+</g>
+</g>
+<!-- g0D -->
+<g class="node" id="station-0D">
+<title>g0D</title>
+<g id="a_station-0D"><a aria-label="HedButt — open gem reference" href="gems.html#g0D" xlink:href="gems.html#g0D" xlink:title="HedButt">
+<path d="M5485,-490C5485,-490 5390,-490 5390,-490 5384,-490 5378,-484 5378,-478 5378,-478 5378,-457 5378,-457 5378,-451 5384,-445 5390,-445 5390,-445 5485,-445 5485,-445 5491,-445 5497,-451 5497,-457 5497,-457 5497,-478 5497,-478 5497,-484 5491,-490 5485,-490" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/0D.png" style="image-rendering:pixelated" width="32" x="5384.5" y="-484.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="5450.5" y="-464.4">HedButt</text>
+</a>
+</g>
+</g>
+<!-- g0E -->
+<g class="node" id="station-0E">
+<title>g0E</title>
+<g id="a_station-0E"><a aria-label="Sword — open gem reference" href="gems.html#g0E" xlink:href="gems.html#g0E" xlink:title="Sword">
+<path d="M6193,-559C6193,-559 6098,-559 6098,-559 6092,-559 6086,-553 6086,-547 6086,-547 6086,-526 6086,-526 6086,-520 6092,-514 6098,-514 6098,-514 6193,-514 6193,-514 6199,-514 6205,-520 6205,-526 6205,-526 6205,-547 6205,-547 6205,-553 6199,-559 6193,-559" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/0E.png" style="image-rendering:pixelated" width="32" x="6092.5" y="-553.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="6158.5" y="-533.4">Sword</text>
+</a>
+</g>
+</g>
+<!-- g0F -->
+<g class="node" id="station-0F">
+<title>g0F</title>
+<g id="a_station-0F"><a aria-label="Bio — open gem reference" href="gems.html#g0F" xlink:href="gems.html#g0F" xlink:title="Bio">
+<path d="M6193,-636C6193,-636 6098,-636 6098,-636 6092,-636 6086,-630 6086,-624 6086,-624 6086,-603 6086,-603 6086,-597 6092,-591 6098,-591 6098,-591 6193,-591 6193,-591 6199,-591 6205,-597 6205,-603 6205,-603 6205,-624 6205,-624 6205,-630 6199,-636 6193,-636" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/0F.png" style="image-rendering:pixelated" width="32" x="6092.5" y="-630.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="6158.5" y="-610.4">Bio</text>
+</a>
+</g>
+</g>
+<!-- g10 -->
+<g class="node" id="station-10">
+<title>g10</title>
+<g id="a_station-10"><a aria-label="Charm — open gem reference" href="gems.html#g10" xlink:href="gems.html#g10" xlink:title="Charm">
+<path d="M5040,-490C5040,-490 4945,-490 4945,-490 4939,-490 4933,-484 4933,-478 4933,-478 4933,-457 4933,-457 4933,-451 4939,-445 4945,-445 4945,-445 5040,-445 5040,-445 5046,-445 5052,-451 5052,-457 5052,-457 5052,-478 5052,-478 5052,-484 5046,-490 5040,-490" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/10.png" style="image-rendering:pixelated" width="32" x="4939.5" y="-484.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="5005.5" y="-464.4">Charm</text>
+</a>
+</g>
+</g>
+<!-- g11 -->
+<g class="node" id="station-11">
+<title>g11</title>
+<g id="a_station-11"><a aria-label="UHF — open gem reference" href="gems.html#g11" xlink:href="gems.html#g11" xlink:title="UHF">
+<path d="M826,-701C826,-701 731,-701 731,-701 725,-701 719,-695 719,-689 719,-689 719,-668 719,-668 719,-662 725,-656 731,-656 731,-656 826,-656 826,-656 832,-656 838,-662 838,-668 838,-668 838,-689 838,-689 838,-695 832,-701 826,-701" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/11.png" style="image-rendering:pixelated" width="32" x="725.5" y="-695.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="791.5" y="-675.4">UHF</text>
+</a>
+</g>
+</g>
+<!-- g12 -->
+<g class="node" id="station-12">
+<title>g12</title>
+<g id="a_station-12"><a aria-label="Nail — open gem reference" href="gems.html#g12" xlink:href="gems.html#g12" xlink:title="Nail">
+<path d="M1622,-912C1622,-912 1527,-912 1527,-912 1521,-912 1515,-906 1515,-900 1515,-900 1515,-879 1515,-879 1515,-873 1521,-867 1527,-867 1527,-867 1622,-867 1622,-867 1628,-867 1634,-873 1634,-879 1634,-879 1634,-900 1634,-900 1634,-906 1628,-912 1622,-912" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/12.png" style="image-rendering:pixelated" width="32" x="1521.5" y="-906.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="1587.5" y="-886.4">Nail</text>
+</a>
+</g>
+</g>
+<!-- g13 -->
+<g class="node" id="station-13">
+<title>g13</title>
+<g id="a_station-13"><a aria-label="Spinout — open gem reference" href="gems.html#g13" xlink:href="gems.html#g13" xlink:title="Spinout">
+<path d="M4302,-788C4302,-788 4207,-788 4207,-788 4201,-788 4195,-782 4195,-776 4195,-776 4195,-755 4195,-755 4195,-749 4201,-743 4207,-743 4207,-743 4302,-743 4302,-743 4308,-743 4314,-749 4314,-755 4314,-755 4314,-776 4314,-776 4314,-782 4308,-788 4302,-788" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/13.png" style="image-rendering:pixelated" width="32" x="4201.5" y="-782.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="4267.5" y="-762.4">Spinout</text>
+</a>
+</g>
+</g>
+<!-- g14 -->
+<g class="node" id="station-14">
+<title>g14</title>
+<g id="a_station-14"><a aria-label="Poison — open gem reference" href="gems.html#g14" xlink:href="gems.html#g14" xlink:title="Poison">
+<path d="M4526,-732C4526,-732 4431,-732 4431,-732 4425,-732 4419,-726 4419,-720 4419,-720 4419,-699 4419,-699 4419,-693 4425,-687 4431,-687 4431,-687 4526,-687 4526,-687 4532,-687 4538,-693 4538,-699 4538,-699 4538,-720 4538,-720 4538,-726 4532,-732 4526,-732" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/14.png" style="image-rendering:pixelated" width="32" x="4425.5" y="-726.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="4491.5" y="-706.4">Poison</text>
+</a>
+</g>
+</g>
+<!-- g15 -->
+<g class="node" id="station-15">
+<title>g15</title>
+<g id="a_station-15"><a aria-label="Remedy — open gem reference" href="gems.html#g15" xlink:href="gems.html#g15" xlink:title="Remedy">
+<path d="M5040,-413C5040,-413 4945,-413 4945,-413 4939,-413 4933,-407 4933,-401 4933,-401 4933,-380 4933,-380 4933,-374 4939,-368 4945,-368 4945,-368 5040,-368 5040,-368 5046,-368 5052,-374 5052,-380 5052,-380 5052,-401 5052,-401 5052,-407 5046,-413 5040,-413" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/15.png" style="image-rendering:pixelated" width="32" x="4939.5" y="-407.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="5005.5" y="-387.4">Remedy</text>
+</a>
+</g>
+</g>
+<!-- g16 -->
+<g class="node" id="station-16">
+<title>g16</title>
+<g id="a_station-16"><a aria-label="Drgnscl — open gem reference" href="gems.html#g16" xlink:href="gems.html#g16" xlink:title="Drgnscl">
+<path d="M3805,-629C3805,-629 3710,-629 3710,-629 3704,-629 3698,-623 3698,-617 3698,-617 3698,-596 3698,-596 3698,-590 3704,-584 3710,-584 3710,-584 3805,-584 3805,-584 3811,-584 3817,-590 3817,-596 3817,-596 3817,-617 3817,-617 3817,-623 3811,-629 3805,-629" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/16.png" style="image-rendering:pixelated" width="32" x="3704.5" y="-623.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="3770.5" y="-603.4">Drgnscl</text>
+</a>
+</g>
+</g>
+<!-- g17 -->
+<g class="node" id="station-17">
+<title>g17</title>
+<g id="a_station-17"><a aria-label="Needle — open gem reference" href="gems.html#g17" xlink:href="gems.html#g17" xlink:title="Needle">
+<path d="M4302,-485C4302,-485 4207,-485 4207,-485 4201,-485 4195,-479 4195,-473 4195,-473 4195,-452 4195,-452 4195,-446 4201,-440 4207,-440 4207,-440 4302,-440 4302,-440 4308,-440 4314,-446 4314,-452 4314,-452 4314,-473 4314,-473 4314,-479 4308,-485 4302,-485" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/17.png" style="image-rendering:pixelated" width="32" x="4201.5" y="-479.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="4267.5" y="-459.4">Needle</text>
+</a>
+</g>
+</g>
+<!-- g18 -->
+<g class="node" id="station-18">
+<title>g18</title>
+<g id="a_station-18"><a aria-label="Punch — open gem reference" href="gems.html#g18" xlink:href="gems.html#g18" xlink:title="Punch">
+<path d="M4785,-485C4785,-485 4690,-485 4690,-485 4684,-485 4678,-479 4678,-473 4678,-473 4678,-452 4678,-452 4678,-446 4684,-440 4690,-440 4690,-440 4785,-440 4785,-440 4791,-440 4797,-446 4797,-452 4797,-452 4797,-473 4797,-473 4797,-479 4791,-485 4785,-485" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/18.png" style="image-rendering:pixelated" width="32" x="4684.5" y="-479.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="4750.5" y="-459.4">Punch</text>
+</a>
+</g>
+</g>
+<!-- g19 -->
+<g class="node" id="station-19">
+<title>g19</title>
+<g id="a_station-19"><a aria-label="Powerfl — open gem reference" href="gems.html#g19" xlink:href="gems.html#g19" xlink:title="Powerfl">
+<path d="M3516,-629C3516,-629 3421,-629 3421,-629 3415,-629 3409,-623 3409,-617 3409,-617 3409,-596 3409,-596 3409,-590 3415,-584 3421,-584 3421,-584 3516,-584 3516,-584 3522,-584 3528,-590 3528,-596 3528,-596 3528,-617 3528,-617 3528,-623 3522,-629 3516,-629" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/19.png" style="image-rendering:pixelated" width="32" x="3415.5" y="-623.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="3481.5" y="-603.4">Powerfl</text>
+</a>
+</g>
+</g>
+<!-- g1A -->
+<g class="node" id="station-1A">
+<title>g1A</title>
+<g id="a_station-1A"><a aria-label="Hammer — open gem reference" href="gems.html#g1A" xlink:href="gems.html#g1A" xlink:title="Hammer">
+<path d="M334,-289C334,-289 239,-289 239,-289 233,-289 227,-283 227,-277 227,-277 227,-256 227,-256 227,-250 233,-244 239,-244 239,-244 334,-244 334,-244 340,-244 346,-250 346,-256 346,-256 346,-277 346,-277 346,-283 340,-289 334,-289" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/1A.png" style="image-rendering:pixelated" width="32" x="233.5" y="-283.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="299.5" y="-263.4">Hammer</text>
+</a>
+</g>
+</g>
+<!-- g1B -->
+<g class="node" id="station-1B">
+<title>g1B</title>
+<g id="a_station-1B"><a aria-label="Heal — open gem reference" href="gems.html#g1B" xlink:href="gems.html#g1B" xlink:title="Heal">
+<path d="M1877,-344C1877,-344 1782,-344 1782,-344 1776,-344 1770,-338 1770,-332 1770,-332 1770,-311 1770,-311 1770,-305 1776,-299 1782,-299 1782,-299 1877,-299 1877,-299 1883,-299 1889,-305 1889,-311 1889,-311 1889,-332 1889,-332 1889,-338 1883,-344 1877,-344" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/1B.png" style="image-rendering:pixelated" width="32" x="1776.5" y="-338.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="1842.5" y="-318.4">Heal</text>
+</a>
+</g>
+</g>
+<!-- g1C -->
+<g class="node" id="station-1C">
+<title>g1C</title>
+<g id="a_station-1C"><a aria-label="Healx2 — open gem reference" href="gems.html#g1C" xlink:href="gems.html#g1C" xlink:title="Healx2">
+<path d="M2814,-451C2814,-451 2719,-451 2719,-451 2713,-451 2707,-445 2707,-439 2707,-439 2707,-418 2707,-418 2707,-412 2713,-406 2719,-406 2719,-406 2814,-406 2814,-406 2820,-406 2826,-412 2826,-418 2826,-418 2826,-439 2826,-439 2826,-445 2820,-451 2814,-451" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/1C.png" style="image-rendering:pixelated" width="32" x="2713.5" y="-445.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="2779.5" y="-425.4">Healx2</text>
+</a>
+</g>
+</g>
+<!-- g1D -->
+<g class="node" id="station-1D">
+<title>g1D</title>
+<g id="a_station-1D"><a aria-label="Healx4 — open gem reference" href="gems.html#g1D" xlink:href="gems.html#g1D" xlink:title="Healx4">
+<path d="M3287,-629C3287,-629 3192,-629 3192,-629 3186,-629 3180,-623 3180,-617 3180,-617 3180,-596 3180,-596 3180,-590 3186,-584 3192,-584 3192,-584 3287,-584 3287,-584 3293,-584 3299,-590 3299,-596 3299,-596 3299,-617 3299,-617 3299,-623 3293,-629 3287,-629" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/1D.png" style="image-rendering:pixelated" width="32" x="3186.5" y="-623.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="3252.5" y="-603.4">Healx4</text>
+</a>
+</g>
+</g>
+<!-- g1E -->
+<g class="node" id="station-1E">
+<title>g1E</title>
+<g id="a_station-1E"><a aria-label="Catcher — open gem reference" href="gems.html#g1E" xlink:href="gems.html#g1E" xlink:title="Catcher">
+<path d="M4526,-485C4526,-485 4431,-485 4431,-485 4425,-485 4419,-479 4419,-473 4419,-473 4419,-452 4419,-452 4419,-446 4425,-440 4431,-440 4431,-440 4526,-440 4526,-440 4532,-440 4538,-446 4538,-452 4538,-452 4538,-473 4538,-473 4538,-479 4532,-485 4526,-485" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/1E.png" style="image-rendering:pixelated" width="32" x="4425.5" y="-479.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="4491.5" y="-459.4">Catcher</text>
+</a>
+</g>
+</g>
+<!-- g1F -->
+<g class="node" id="station-1F">
+<title>g1F</title>
+<g id="a_station-1F"><a aria-label="Dowser — open gem reference" href="gems.html#g1F" xlink:href="gems.html#g1F" xlink:title="Dowser">
+<path d="M3805,-341C3805,-341 3710,-341 3710,-341 3704,-341 3698,-335 3698,-329 3698,-329 3698,-308 3698,-308 3698,-302 3704,-296 3710,-296 3710,-296 3805,-296 3805,-296 3811,-296 3817,-302 3817,-308 3817,-308 3817,-329 3817,-329 3817,-335 3811,-341 3805,-341" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/1F.png" style="image-rendering:pixelated" width="32" x="3704.5" y="-335.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="3770.5" y="-315.4">Dowser</text>
+</a>
+</g>
+</g>
+<!-- g20 -->
+<g class="node" id="station-20">
+<title>g20</title>
+<g id="a_station-20"><a aria-label="Plasma — open gem reference" href="gems.html#g20" xlink:href="gems.html#g20" xlink:title="Plasma">
+<path d="M1622,-131C1622,-131 1527,-131 1527,-131 1521,-131 1515,-125 1515,-119 1515,-119 1515,-98 1515,-98 1515,-92 1521,-86 1527,-86 1527,-86 1622,-86 1622,-86 1628,-86 1634,-92 1634,-98 1634,-98 1634,-119 1634,-119 1634,-125 1628,-131 1622,-131" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/20.png" style="image-rendering:pixelated" width="32" x="1521.5" y="-125.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="1587.5" y="-105.4">Plasma</text>
+</a>
+</g>
+</g>
+<!-- g21 -->
+<g class="node" id="station-21">
+<title>g21</title>
+<g id="a_station-21"><a aria-label="Flash — open gem reference" href="gems.html#g21" xlink:href="gems.html#g21" xlink:title="Flash">
+<path d="M4067,-788C4067,-788 3972,-788 3972,-788 3966,-788 3960,-782 3960,-776 3960,-776 3960,-755 3960,-755 3960,-749 3966,-743 3972,-743 3972,-743 4067,-743 4067,-743 4073,-743 4079,-749 4079,-755 4079,-755 4079,-776 4079,-776 4079,-782 4073,-788 4067,-788" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/21.png" style="image-rendering:pixelated" width="32" x="3966.5" y="-782.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="4032.5" y="-762.4">Flash</text>
+</a>
+</g>
+</g>
+<!-- g22 -->
+<g class="node" id="station-22">
+<title>g22</title>
+<g id="a_station-22"><a aria-label="Clutz — open gem reference" href="gems.html#g22" xlink:href="gems.html#g22" xlink:title="Clutz">
+<path d="M3287,-523C3287,-523 3192,-523 3192,-523 3186,-523 3180,-517 3180,-511 3180,-511 3180,-490 3180,-490 3180,-484 3186,-478 3192,-478 3192,-478 3287,-478 3287,-478 3293,-478 3299,-484 3299,-490 3299,-490 3299,-511 3299,-511 3299,-517 3293,-523 3287,-523" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/22.png" style="image-rendering:pixelated" width="32" x="3186.5" y="-517.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="3252.5" y="-497.4">Clutz</text>
+</a>
+</g>
+</g>
+<!-- g23 -->
+<g class="node" id="station-23">
+<title>g23</title>
+<g id="a_station-23"><a aria-label="MtrDrve — open gem reference" href="gems.html#g23" xlink:href="gems.html#g23" xlink:title="MtrDrve">
+<path d="M5714,-636C5714,-636 5619,-636 5619,-636 5613,-636 5607,-630 5607,-624 5607,-624 5607,-603 5607,-603 5607,-597 5613,-591 5619,-591 5619,-591 5714,-591 5714,-591 5720,-591 5726,-597 5726,-603 5726,-603 5726,-624 5726,-624 5726,-630 5720,-636 5714,-636" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/23.png" style="image-rendering:pixelated" width="32" x="5613.5" y="-630.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="5679.5" y="-610.4">MtrDrve</text>
+</a>
+</g>
+</g>
+<!-- g24 -->
+<g class="node" id="station-24">
+<title>g24</title>
+<g id="a_station-24"><a aria-label="♠Killer — open gem reference" href="gems.html#g24" xlink:href="gems.html#g24" xlink:title="♠Killer">
+<path d="M3516,-825C3516,-825 3421,-825 3421,-825 3415,-825 3409,-819 3409,-813 3409,-813 3409,-792 3409,-792 3409,-786 3415,-780 3421,-780 3421,-780 3516,-780 3516,-780 3522,-780 3528,-786 3528,-792 3528,-792 3528,-813 3528,-813 3528,-819 3522,-825 3516,-825" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/24.png" style="image-rendering:pixelated" width="32" x="3415.5" y="-819.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="3481.5" y="-799.4">♠Killer</text>
+</a>
+</g>
+</g>
+<!-- g25 -->
+<g class="node" id="station-25">
+<title>g25</title>
+<g id="a_station-25"><a aria-label="♥Killer — open gem reference" href="gems.html#g25" xlink:href="gems.html#g25" xlink:title="♥Killer">
+<path d="M107,-344C107,-344 12,-344 12,-344 6,-344 0,-338 0,-332 0,-332 0,-311 0,-311 0,-305 6,-299 12,-299 12,-299 107,-299 107,-299 113,-299 119,-305 119,-311 119,-311 119,-332 119,-332 119,-338 113,-344 107,-344" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/25.png" style="image-rendering:pixelated" width="32" x="6.5" y="-338.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="72.5" y="-318.4">♥Killer</text>
+</a>
+</g>
+</g>
+<!-- g26 -->
+<g class="node" id="station-26">
+<title>g26</title>
+<g id="a_station-26"><a aria-label="♣Killer — open gem reference" href="gems.html#g26" xlink:href="gems.html#g26" xlink:title="♣Killer">
+<path d="M1398,-912C1398,-912 1303,-912 1303,-912 1297,-912 1291,-906 1291,-900 1291,-900 1291,-879 1291,-879 1291,-873 1297,-867 1303,-867 1303,-867 1398,-867 1398,-867 1404,-867 1410,-873 1410,-879 1410,-879 1410,-900 1410,-900 1410,-906 1404,-912 1398,-912" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/26.png" style="image-rendering:pixelated" width="32" x="1297.5" y="-906.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="1363.5" y="-886.4">♣Killer</text>
+</a>
+</g>
+</g>
+<!-- g27 -->
+<g class="node" id="station-27">
+<title>g27</title>
+<g id="a_station-27"><a aria-label="♦Killer — open gem reference" href="gems.html#g27" xlink:href="gems.html#g27" xlink:title="♦Killer">
+<path d="M334,-373C334,-373 239,-373 239,-373 233,-373 227,-367 227,-361 227,-361 227,-340 227,-340 227,-334 233,-328 239,-328 239,-328 334,-328 334,-328 340,-328 346,-334 346,-340 346,-340 346,-361 346,-361 346,-367 340,-373 334,-373" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/27.png" style="image-rendering:pixelated" width="32" x="233.5" y="-367.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="299.5" y="-347.4">♦Killer</text>
+</a>
+</g>
+</g>
+<!-- g28 -->
+<g class="node" id="station-28">
+<title>g28</title>
+<g id="a_station-28"><a aria-label="Shield — open gem reference" href="gems.html#g28" xlink:href="gems.html#g28" xlink:title="Shield">
+<path d="M5940,-559C5940,-559 5845,-559 5845,-559 5839,-559 5833,-553 5833,-547 5833,-547 5833,-526 5833,-526 5833,-520 5839,-514 5845,-514 5845,-514 5940,-514 5940,-514 5946,-514 5952,-520 5952,-526 5952,-526 5952,-547 5952,-547 5952,-553 5946,-559 5940,-559" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/28.png" style="image-rendering:pixelated" width="32" x="5839.5" y="-553.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="5905.5" y="-533.4">Shield</text>
+</a>
+</g>
+</g>
+<!-- g29 -->
+<g class="node" id="station-29">
+<title>g29</title>
+<g id="a_station-29"><a aria-label="Death — open gem reference" href="gems.html#g29" xlink:href="gems.html#g29" xlink:title="Death">
+<path d="M6648,-775C6648,-775 6553,-775 6553,-775 6547,-775 6541,-769 6541,-763 6541,-763 6541,-742 6541,-742 6541,-736 6547,-730 6553,-730 6553,-730 6648,-730 6648,-730 6654,-730 6660,-736 6660,-742 6660,-742 6660,-763 6660,-763 6660,-769 6654,-775 6648,-775" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/29.png" style="image-rendering:pixelated" width="32" x="6547.5" y="-769.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="6613.5" y="-749.4">Death</text>
+</a>
+</g>
+</g>
+<!-- g2A -->
+<g class="node" id="station-2A">
+<title>g2A</title>
+<g id="a_station-2A"><a aria-label="Hbrnate — open gem reference" href="gems.html#g2A" xlink:href="gems.html#g2A" xlink:title="Hbrnate">
+<path d="M5940,-636C5940,-636 5845,-636 5845,-636 5839,-636 5833,-630 5833,-624 5833,-624 5833,-603 5833,-603 5833,-597 5839,-591 5845,-591 5845,-591 5940,-591 5940,-591 5946,-591 5952,-597 5952,-603 5952,-603 5952,-624 5952,-624 5952,-630 5946,-636 5940,-636" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/2A.png" style="image-rendering:pixelated" width="32" x="5839.5" y="-630.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="5905.5" y="-610.4">Hbrnate</text>
+</a>
+</g>
+</g>
+<!-- g2B -->
+<g class="node" id="station-2B">
+<title>g2B</title>
+<g id="a_station-2B"><a aria-label="Dream — open gem reference" href="gems.html#g2B" xlink:href="gems.html#g2B" xlink:title="Dream">
+<path d="M3287,-446C3287,-446 3192,-446 3192,-446 3186,-446 3180,-440 3180,-434 3180,-434 3180,-413 3180,-413 3180,-407 3186,-401 3192,-401 3192,-401 3287,-401 3287,-401 3293,-401 3299,-407 3299,-413 3299,-413 3299,-434 3299,-434 3299,-440 3293,-446 3287,-446" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/2B.png" style="image-rendering:pixelated" width="32" x="3186.5" y="-440.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="3252.5" y="-420.4">Dream</text>
+</a>
+</g>
+</g>
+<!-- g2C -->
+<g class="node" id="station-2C">
+<title>g2C</title>
+<g id="a_station-2C"><a aria-label="Counter — open gem reference" href="gems.html#g2C" xlink:href="gems.html#g2C" xlink:title="Counter">
+<path d="M3516,-452C3516,-452 3421,-452 3421,-452 3415,-452 3409,-446 3409,-440 3409,-440 3409,-419 3409,-419 3409,-413 3415,-407 3421,-407 3421,-407 3516,-407 3516,-407 3522,-407 3528,-413 3528,-419 3528,-419 3528,-440 3528,-440 3528,-446 3522,-452 3516,-452" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/2C.png" style="image-rendering:pixelated" width="32" x="3415.5" y="-446.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="3481.5" y="-426.4">Counter</text>
+</a>
+</g>
+</g>
+<!-- g2D -->
+<g class="node" id="station-2D">
+<title>g2D</title>
+<g id="a_station-2D"><a aria-label="Reflect — open gem reference" href="gems.html#g2D" xlink:href="gems.html#g2D" xlink:title="Reflect">
+<path d="M2814,-629C2814,-629 2719,-629 2719,-629 2713,-629 2707,-623 2707,-617 2707,-617 2707,-596 2707,-596 2707,-590 2713,-584 2719,-584 2719,-584 2814,-584 2814,-584 2820,-584 2826,-590 2826,-596 2826,-596 2826,-617 2826,-617 2826,-623 2820,-629 2814,-629" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/2D.png" style="image-rendering:pixelated" width="32" x="2713.5" y="-623.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="2779.5" y="-603.4">Reflect</text>
+</a>
+</g>
+</g>
+<!-- g2E -->
+<g class="node" id="station-2E">
+<title>g2E</title>
+<g id="a_station-2E"><a aria-label="MinHand — open gem reference" href="gems.html#g2E" xlink:href="gems.html#g2E" xlink:title="MinHand">
+<path d="M4067,-341C4067,-341 3972,-341 3972,-341 3966,-341 3960,-335 3960,-329 3960,-329 3960,-308 3960,-308 3960,-302 3966,-296 3972,-296 3972,-296 4067,-296 4067,-296 4073,-296 4079,-302 4079,-308 4079,-308 4079,-329 4079,-329 4079,-335 4073,-341 4067,-341" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/2E.png" style="image-rendering:pixelated" width="32" x="3966.5" y="-335.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="4032.5" y="-315.4">MinHand</text>
+</a>
+</g>
+</g>
+<!-- g2F -->
+<g class="node" id="station-2F">
+<title>g2F</title>
+<g id="a_station-2F"><a aria-label="Helmet — open gem reference" href="gems.html#g2F" xlink:href="gems.html#g2F" xlink:title="Helmet">
+<path d="M5714,-490C5714,-490 5619,-490 5619,-490 5613,-490 5607,-484 5607,-478 5607,-478 5607,-457 5607,-457 5607,-451 5613,-445 5619,-445 5619,-445 5714,-445 5714,-445 5720,-445 5726,-451 5726,-457 5726,-457 5726,-478 5726,-478 5726,-484 5720,-490 5714,-490" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/2F.png" style="image-rendering:pixelated" width="32" x="5613.5" y="-484.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="5679.5" y="-464.4">Helmet</text>
+</a>
+</g>
+</g>
+<!-- g30 -->
+<g class="node" id="station-30">
+<title>g30</title>
+<g id="a_station-30"><a aria-label="Life — open gem reference" href="gems.html#g30" xlink:href="gems.html#g30" xlink:title="Life">
+<path d="M564,-527C564,-527 469,-527 469,-527 463,-527 457,-521 457,-515 457,-515 457,-494 457,-494 457,-488 463,-482 469,-482 469,-482 564,-482 564,-482 570,-482 576,-488 576,-494 576,-494 576,-515 576,-515 576,-521 570,-527 564,-527" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/30.png" style="image-rendering:pixelated" width="32" x="463.5" y="-521.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="529.5" y="-501.4">Life</text>
+</a>
+</g>
+</g>
+<!-- g31 -->
+<g class="node" id="station-31">
+<title>g31</title>
+<g id="a_station-31"><a aria-label="Vaccine — open gem reference" href="gems.html#g31" xlink:href="gems.html#g31" xlink:title="Vaccine">
+<path d="M2572,-447C2572,-447 2477,-447 2477,-447 2471,-447 2465,-441 2465,-435 2465,-435 2465,-414 2465,-414 2465,-408 2471,-402 2477,-402 2477,-402 2572,-402 2572,-402 2578,-402 2584,-408 2584,-414 2584,-414 2584,-435 2584,-435 2584,-441 2578,-447 2572,-447" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/31.png" style="image-rendering:pixelated" width="32" x="2471.5" y="-441.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="2537.5" y="-421.4">Vaccine</text>
+</a>
+</g>
+</g>
+<!-- g32 -->
+<g class="node" id="station-32">
+<title>g32</title>
+<g id="a_station-32"><a aria-label="HiSpeed — open gem reference" href="gems.html#g32" xlink:href="gems.html#g32" xlink:title="HiSpeed">
+<path d="M3805,-485C3805,-485 3710,-485 3710,-485 3704,-485 3698,-479 3698,-473 3698,-473 3698,-452 3698,-452 3698,-446 3704,-440 3710,-440 3710,-440 3805,-440 3805,-440 3811,-440 3817,-446 3817,-452 3817,-452 3817,-473 3817,-473 3817,-479 3811,-485 3805,-485" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/32.png" style="image-rendering:pixelated" width="32" x="3704.5" y="-479.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="3770.5" y="-459.4">HiSpeed</text>
+</a>
+</g>
+</g>
+<!-- g33 -->
+<g class="node" id="station-33">
+<title>g33</title>
+<g id="a_station-33"><a aria-label="♠Change — open gem reference" href="gems.html#g33" xlink:href="gems.html#g33" xlink:title="♠Change">
+<path d="M6865,-597C6865,-597 6770,-597 6770,-597 6764,-597 6758,-591 6758,-585 6758,-585 6758,-564 6758,-564 6758,-558 6764,-552 6770,-552 6770,-552 6865,-552 6865,-552 6871,-552 6877,-558 6877,-564 6877,-564 6877,-585 6877,-585 6877,-591 6871,-597 6865,-597" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/33.png" style="image-rendering:pixelated" width="32" x="6764.5" y="-591.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="6830.5" y="-571.4">♠Change</text>
+</a>
+</g>
+</g>
+<!-- g34 -->
+<g class="node" id="station-34">
+<title>g34</title>
+<g id="a_station-34"><a aria-label="♥Change — open gem reference" href="gems.html#g34" xlink:href="gems.html#g34" xlink:title="♥Change">
+<path d="M6648,-597C6648,-597 6553,-597 6553,-597 6547,-597 6541,-591 6541,-585 6541,-585 6541,-564 6541,-564 6541,-558 6547,-552 6553,-552 6553,-552 6648,-552 6648,-552 6654,-552 6660,-558 6660,-564 6660,-564 6660,-585 6660,-585 6660,-591 6654,-597 6648,-597" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/34.png" style="image-rendering:pixelated" width="32" x="6547.5" y="-591.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="6613.5" y="-571.4">♥Change</text>
+</a>
+</g>
+</g>
+<!-- g35 -->
+<g class="node" id="station-35">
+<title>g35</title>
+<g id="a_station-35"><a aria-label="♣Change — open gem reference" href="gems.html#g35" xlink:href="gems.html#g35" xlink:title="♣Change">
+<path d="M7130,-341C7130,-341 7035,-341 7035,-341 7029,-341 7023,-335 7023,-329 7023,-329 7023,-308 7023,-308 7023,-302 7029,-296 7035,-296 7035,-296 7130,-296 7130,-296 7136,-296 7142,-302 7142,-308 7142,-308 7142,-329 7142,-329 7142,-335 7136,-341 7130,-341" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/35.png" style="image-rendering:pixelated" width="32" x="7029.5" y="-335.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="7095.5" y="-315.4">♣Change</text>
+</a>
+</g>
+</g>
+<!-- g36 -->
+<g class="node" id="station-36">
+<title>g36</title>
+<g id="a_station-36"><a aria-label="♦Change — open gem reference" href="gems.html#g36" xlink:href="gems.html#g36" xlink:title="♦Change">
+<path d="M2310,-380C2310,-380 2215,-380 2215,-380 2209,-380 2203,-374 2203,-368 2203,-368 2203,-347 2203,-347 2203,-341 2209,-335 2215,-335 2215,-335 2310,-335 2310,-335 2316,-335 2322,-341 2322,-347 2322,-347 2322,-368 2322,-368 2322,-374 2316,-380 2310,-380" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/36.png" style="image-rendering:pixelated" width="32" x="2209.5" y="-374.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="2275.5" y="-354.4">♦Change</text>
+</a>
+</g>
+</g>
+<!-- g37 -->
+<g class="node" id="station-37">
+<title>g37</title>
+<g id="a_station-37"><a aria-label="★Change — open gem reference" href="gems.html#g37" xlink:href="gems.html#g37" xlink:title="★Change">
+<path d="M1622,-45C1622,-45 1527,-45 1527,-45 1521,-45 1515,-39 1515,-33 1515,-33 1515,-12 1515,-12 1515,-6 1521,0 1527,0 1527,0 1622,0 1622,0 1628,0 1634,-6 1634,-12 1634,-12 1634,-33 1634,-33 1634,-39 1628,-45 1622,-45" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/37.png" style="image-rendering:pixelated" width="32" x="1521.5" y="-39.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="1587.5" y="-19.4">★Change</text>
+</a>
+</g>
+</g>
+<!-- g38 -->
+<g class="node" id="station-38">
+<title>g38</title>
+<g id="a_station-38"><a aria-label="♠Block — open gem reference" href="gems.html#g38" xlink:href="gems.html#g38" xlink:title="♠Block">
+<path d="M3034,-629C3034,-629 2939,-629 2939,-629 2933,-629 2927,-623 2927,-617 2927,-617 2927,-596 2927,-596 2927,-590 2933,-584 2939,-584 2939,-584 3034,-584 3034,-584 3040,-584 3046,-590 3046,-596 3046,-596 3046,-617 3046,-617 3046,-623 3040,-629 3034,-629" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/38.png" style="image-rendering:pixelated" width="32" x="2933.5" y="-623.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="2999.5" y="-603.4">♠Block</text>
+</a>
+</g>
+</g>
+<!-- g39 -->
+<g class="node" id="station-39">
+<title>g39</title>
+<g id="a_station-39"><a aria-label="♥Block — open gem reference" href="gems.html#g39" xlink:href="gems.html#g39" xlink:title="♥Block">
+<path d="M983,-527C983,-527 888,-527 888,-527 882,-527 876,-521 876,-515 876,-515 876,-494 876,-494 876,-488 882,-482 888,-482 888,-482 983,-482 983,-482 989,-482 995,-488 995,-494 995,-494 995,-515 995,-515 995,-521 989,-527 983,-527" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/39.png" style="image-rendering:pixelated" width="32" x="882.5" y="-521.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="948.5" y="-501.4">♥Block</text>
+</a>
+</g>
+</g>
+<!-- g3A -->
+<g class="node" id="station-3A">
+<title>g3A</title>
+<g id="a_station-3A"><a aria-label="♣Block — open gem reference" href="gems.html#g3A" xlink:href="gems.html#g3A" xlink:title="♣Block">
+<path d="M1140,-958C1140,-958 1045,-958 1045,-958 1039,-958 1033,-952 1033,-946 1033,-946 1033,-925 1033,-925 1033,-919 1039,-913 1045,-913 1045,-913 1140,-913 1140,-913 1146,-913 1152,-919 1152,-925 1152,-925 1152,-946 1152,-946 1152,-952 1146,-958 1140,-958" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/3A.png" style="image-rendering:pixelated" width="32" x="1039.5" y="-952.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="1105.5" y="-932.4">♣Block</text>
+</a>
+</g>
+</g>
+<!-- g3B -->
+<g class="node" id="station-3B">
+<title>g3B</title>
+<g id="a_station-3B"><a aria-label="♦Block — open gem reference" href="gems.html#g3B" xlink:href="gems.html#g3B" xlink:title="♦Block">
+<path d="M7359,-275C7359,-275 7264,-275 7264,-275 7258,-275 7252,-269 7252,-263 7252,-263 7252,-242 7252,-242 7252,-236 7258,-230 7264,-230 7264,-230 7359,-230 7359,-230 7365,-230 7371,-236 7371,-242 7371,-242 7371,-263 7371,-263 7371,-269 7365,-275 7359,-275" fill="white" stroke="#aab7be"/>
+<image height="32" href="gem_art/3B.png" style="image-rendering:pixelated" width="32" x="7258.5" y="-269.4"/><text font-family="DejaVu Sans" font-size="11" text-anchor="middle" x="7324.5" y="-249.4">♦Block</text>
+</a>
+</g>
+</g>
+</g>
+</svg>

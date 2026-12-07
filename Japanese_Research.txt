@@ -1,0 +1,2 @@
+Japanese ROM SHA-1: 8b1396cf9dbc77246b3443810282b8b9bcb65a67
+58 name and biography records; Japanese code uses one biography message (0x1F4 + index), unlike English continuation lookup. Translation and approximate romanisations are editorial, not official. Mode 2 punctuation at 27/28 provisionally transcribed as parentheses; verify glyph shape in-game. No runtime testing.

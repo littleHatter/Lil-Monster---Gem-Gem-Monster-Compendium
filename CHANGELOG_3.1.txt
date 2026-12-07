@@ -1,0 +1,1 @@
+v3.1: player development, rewards, companion attributes, action mechanics, updated gem entries and Battle Lab. Static ROM checks only; browser/emulator testing outstanding. Working-deck persistence and Virus bookkeeping need runtime tests. Existing artwork preserved.

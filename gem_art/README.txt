@@ -1,0 +1,1 @@
+Original 16x16 graphics from English ROM 0x6A4E0, 64 bytes per icon; column-major tile order. Index zero transparent. Palette RGB values sampled from GEMROKU screenshot: [[(255, 148, 148), (198, 49, 49), (57, 8, 8)], [(156, 206, 255), (0, 99, 198), (0, 33, 66)]]. 17 player identifications support sequential ID mapping; other associations inferred.

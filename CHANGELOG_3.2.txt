@@ -1,0 +1,2 @@
+v3.2 — Minigames & Companion Care
+Shuffle point and reward tables and sleep masks rechecked against both ROMs. Companion Stats, revised gem formulas, Noobay / Nube, Canary, environmental clock and Pop Forest healing, Minigame Lab. GP model and prize details retained from earlier investigation, not independently runtime-validated. Screenshot-derived car art; schematic track. Unknown sources remain None documented. Technical caveats retained in research.

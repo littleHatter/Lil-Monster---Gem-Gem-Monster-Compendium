@@ -1,0 +1,140 @@
+Bestiary number,Monster,Opening ROM offset,Continuation message ID,Continuation ROM offset,Opening page (original line breaks),Continuation page (original line breaks),Reading text
+1,Marion,0x4AF6F,0x01F3,0x45E82,"A very popular
+monster. He is","friendly and
+prankish.",A very popular monster. He is friendly and prankish.
+2,Ace,0x4AF8D,,,"Seems snobbish but
+in fact is nice.",,Seems snobbish but in fact is nice.
+3,Kelly,0x4AFB1,0x01F4,0x45E99,"Cranky little guy,
+but he is always",nice to Libby.,"Cranky little guy, but he is always nice to Libby."
+4,Libby,0x4AFD5,,,"Pampered and dis-
+likes fighting.",,Pampered and dis-likes fighting.
+5,Buster,0x4AFF7,,,"Talkative and
+impatient.",,Talkative and impatient.
+6,Bas,0x4B010,0x01F5,0x45EA8,"Honest, and
+popular with the",other monsters.,"Honest, and popular with the other monsters."
+7,Giran,0x4B02D,,,"Likes fighting and
+is never content.",,Likes fighting and is never content.
+8,Guran,0x4B052,0x01F6,0x45EB8,"Says he's Patran's
+pupil, but Patran",denies this.,"Says he's Patran's pupil, but Patran denies this."
+9,Patran,0x4B077,0x01F7,0x45EC5,"A proud, but
+soft-hearted",monster.,"A proud, but soft-hearted monster."
+10,Loover,0x4B091,0x01F8,0x45ECE,"Patient and calm.
+He is a gourmet",and eats slowly.,Patient and calm. He is a gourmet and eats slowly.
+11,Harry,0x4B0B3,0x01F9,0x45EDF,"Usually calm but
+once angered,",beware!,"Usually calm but once angered, beware!"
+12,Zubada,0x4B0D2,0x01FA,0x45EE7,"Looks like he
+enjoys fighting","but in actuality
+is very mellow.",Looks like he enjoys fighting but in actuality is very mellow.
+13,Tongo,0x4B0F0,0x01FB,0x45F08,"Lazy most of the
+time, but able","to focus when
+it matters.","Lazy most of the time, but able to focus when it matters."
+14,Icarus,0x4B110,0x01FC,0x45F22,"A rare monster
+from far away.","His personality
+is a mystery.",A rare monster from far away. His personality is a mystery.
+15,Argon,0x4B12E,0x01FD,0x45F40,"Ferocious and
+a follower of",Cool Joe.,Ferocious and a follower of Cool Joe.
+16,Isarko,0x4B14A,0x01FE,0x45F4A,"Yearns to be
+human, and","dislikes being
+called a monster.","Yearns to be human, and dislikes being called a monster."
+17,Isarmi,0x4B162,0x01FF,0x45F6B,"Says he's an ally
+of justice but","he doesn't
+fight fairly.",Says he's an ally of justice but he doesn't fight fairly.
+18,Isarie,0x4B183,0x0200,0x45F84,"This is not a
+stuffed animal.","Don't let its
+looks fool you.",This is not a stuffed animal. Don't let its looks fool you.
+19,Pocky,0x4B1A1,0x0201,0x45FA2,"Takes to people
+right away.","Smart, so keep
+an eye on him.","Takes to people right away. Smart, so keep an eye on him."
+20,Ulan,0x4B1BD,0x0202,0x45FC0,"Intelligent and
+understands some",human speech.,Intelligent and understands some human speech.
+21,Rob,0x4B1DE,0x0203,0x45FCE,"Cute monster
+that loves",gem battles.,Cute monster that loves gem battles.
+22,Hot,0x4B1F6,0x0204,0x45FDB,"Usually lives in
+snowy mountains.",Loves to sleep.,Usually lives in snowy mountains. Loves to sleep.
+23,Pot,0x4B218,0x0205,0x45FEB,"Lives in a cave
+so he doesn't","have many
+monster friends.",Lives in a cave so he doesn't have many monster friends.
+24,Hat,0x4B236,0x0206,0x46006,"Won't go out
+without his cap.","Rumor has it
+that he is bald.",Won't go out without his cap. Rumor has it that he is bald.
+25,Mule,0x4B254,,,"Only those who are
+pure can see him.",,Only those who are pure can see him.
+26,Macron,0x4B279,0x0207,0x46024,"An aloof monster
+who doesn't","think deeply
+about things.",An aloof monster who doesn't think deeply about things.
+27,Art,0x4B296,0x0208,0x4603F,"Resistant to
+cold and hates",Cool Joe.,Resistant to cold and hates Cool Joe.
+28,Mocco,0x4B2B2,0x0209,0x46049,"Inexperienced,
+but makes up for","this fact by
+trying hard.","Inexperienced, but makes up for this fact by trying hard."
+29,Nube,0x4B2D2,0x020A,0x46063,"Doesn't use gems
+effectively. Will","someone please
+help him out?",Doesn't use gems effectively. Will someone please help him out?
+30,Kabcho,0x4B2F5,,,"Will eat anything
+including gems.",,Will eat anything including gems.
+31,Kalgon,0x4B317,0x020B,0x46080,"An old monster
+who wants to","retire from
+gem battles.",An old monster who wants to retire from gem battles.
+32,Taurus,0x4B333,,,"Violent monster,
+don't anger him.",,"Violent monster, don't anger him."
+33,Helion,0x4B355,,,"Aims to be the
+best gem battler.",,Aims to be the best gem battler.
+34,Makmki,0x4B376,0x020C,0x46099,"Raised near water.
+Gets angry when","anyone calls him
+""poop"".","Raised near water. Gets angry when anyone calls him ""poop""."
+35,Pipino,0x4B399,0x020D,0x460B2,"Only comes out
+when the weather","is nice and
+warm.",Only comes out when the weather is nice and warm.
+36,Popoki,0x4B3B9,0x020E,0x460C4,"Excellent sense
+of battle! What","makes him so
+strong?",Excellent sense of battle! What makes him so strong?
+37,Prop,0x4B3D9,,,"Good at fast,
+flying fights.",,"Good at fast, flying fights."
+38,Popper,0x4B3F6,0x020F,0x460D9,"Breeds quickly.
+United closely",to its own kind.,Breeds quickly. United closely to its own kind.
+39,Tak,0x4B415,,,"Superb defensive
+abilities.",,Superb defensive abilities.
+40,Gyro,0x4B431,0x0210,0x460EA,"Cool Joe's pet
+monster. Ignores","all gem battle
+rules.",Cool Joe's pet monster. Ignores all gem battle rules.
+41,Pakkum,0x4B451,0x0211,0x46100,"None of the other
+monsters want to",be seen with him.,None of the other monsters want to be seen with him.
+42,Niko,0x4B474,0x0212,0x46112,"Acts like an old
+man and he smells",kind of funny.,Acts like an old man and he smells kind of funny.
+43,Elias,0x4B497,0x0213,0x46121,"An alien monster
+originally from",another planet.,An alien monster originally from another planet.
+44,Image,0x4B4B8,0x0214,0x46131,"Clumsy, and isn't
+comfortable",around others.,"Clumsy, and isn't comfortable around others."
+45,Wave,0x4B4D6,0x0215,0x46140,"Believes he is
+the best looking",monster.,Believes he is the best looking monster.
+46,Ribbon,0x4B4F6,0x0216,0x46149,"Doesn't enjoy
+fighting, but","will if he is
+pushed.","Doesn't enjoy fighting, but will if he is pushed."
+47,Piyo,0x4B512,0x0217,0x4615F,"A great monster
+who enjoys","participating in
+gem battles.",A great monster who enjoys participating in gem battles.
+48,Ferio,0x4B52D,0x0218,0x4617D,"A legendary hero.
+All monsters","want to get
+along with him.",A legendary hero. All monsters want to get along with him.
+49,Hebo,0x4B54C,,,"Doesn't use his
+brain much.",,Doesn't use his brain much.
+50,Gizmo,0x4B568,0x0219,0x46199,"More violent than
+other monsters.","A terrifying
+devil.",More violent than other monsters. A terrifying devil.
+51,Kromar,0x4B58A,0x021A,0x461AD,"Cruel, showy,
+narcissistic",and strong!,"Cruel, showy, narcissistic and strong!"
+52,Cupee,0x4B5A5,0x021B,0x461B9,"A coward who
+someday wants",to be strong.,A coward who someday wants to be strong.
+53,Kabara,0x4B5C0,0x021C,0x461C7,"When threatened,
+he will roll up","in a ball to
+protect himself.","When threatened, he will roll up in a ball to protect himself."
+54,Akua,0x4B5E1,,,"Best swimmer among
+all the monsters.",,Best swimmer among all the monsters.
+55,Gajul,0x4B606,,,"Violent tempered.
+Loves fighting.",,Violent tempered. Loves fighting.
+56,Tricky,0x4B628,,,"Quick learner and
+always positive.",,Quick learner and always positive.
+57,Spider,0x4B64B,,,"Conceited and not
+very friendly.",,Conceited and not very friendly.
+58,Copini,0x4B66C,0x021D,0x461E5,"Seems cute, but
+in reality is",tough and silet.,"Seems cute, but in reality is tough and silet."
